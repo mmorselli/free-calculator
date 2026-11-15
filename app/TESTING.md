@@ -1,49 +1,49 @@
-# Verifiche — 15 novembre 2026
+# Verification — November 15, 2026
 
-## Gestione delle lingue
+## Language support
 
-- Compilazione: `cargo build --locked --offline`, riuscita senza avvisi.
-- Test Rust: `cargo test --locked --offline`, 20 superati. I 10 test di localizzazione coprono selezione di sistema e manuale, varianti regionali, ripiego inglese, personalizzazione di `en.json`, file non validi, segnaposto, ricaricamento, UTF-8 con BOM, copertura dei cataloghi e compatibilità delle preferenze precedenti.
-- Cataloghi inglese e italiano: 805 voci ciascuno, comprese interfaccia, guida, errori, finanza, nomi delle unità e costanti. Stesse chiavi e segnaposto compatibili.
-- Controlli nell’eseguibile: 44 superati, nessun fallimento. Rapporto: `../checks/i18n/screenshot.checks.json`.
-- Acquisizioni reali: 34 immagini in `../checks/i18n/`, con tutte le modalità in inglese e italiano nei due temi, dimensioni compatte, cronologia e selettore della lingua. Controllate visivamente le schermate principali, finanza, unità e Impostazioni.
-- La modalità di verifica usa uno stato isolato; il file personale `calcolatrice-dati.json` è rimasto invariato.
-- Eseguibile distribuito: copia della build di sviluppo verificata; hash in `build-info.json`. La build release non è stata eseguita.
+- Build: `cargo build --locked --offline`, successful with no warnings.
+- Rust tests: `cargo test --locked --offline`, 20 passed. The 10 localization tests cover system and manual selection, regional variants, English fallback, `en.json` customization, invalid files, placeholders, reloading, UTF-8 with a BOM, catalog coverage, and compatibility with older preferences.
+- English and Italian catalogs: 805 entries each, covering the interface, help, errors, finance, unit names, and constants. Both catalogs have the same keys and compatible placeholders.
+- Executable checks: 44 passed, no failures. Report: `../checks/i18n/screenshot.checks.json`.
+- Actual captures: 34 images in `../checks/i18n/`, covering all modes in English and Italian with both themes, compact layouts, history, and the language selector. The main screens, finance, units, and Settings were visually inspected.
+- Verification mode uses an isolated state; the personal `calcolatrice-dati.json` file remained unchanged.
+- Distributed executable: a copy of the verified development build; its hash is in `build-info.json`. A release build was not performed.
 
-La rilevazione della lingua usa le API Windows. I casi di selezione e ripiego sono testati con codici di lingua forniti ai test; non è stata modificata la lingua del sistema operativo. Restano validi i limiti delle verifiche native e dei cambi online descritti sotto.
+Language detection uses Windows APIs. Selection and fallback cases are tested with language codes supplied to the tests; the operating system's language was not changed. The limitations of native input and online exchange-rate verification described below still apply.
 
-## Nuovo stile chiaro e scuro
+## New light and dark styles
 
-- Compilazione: `cargo build --locked --offline`, riuscita senza avvisi.
-- Test Rust: `cargo test --locked --offline`, 10 test superati.
-- Controlli nell’eseguibile: 44 superati, nessun fallimento. Ai 35 controlli precedenti si aggiungono 9 verifiche dell’interfaccia tramite eventi egui: clic sui tasti 7 + 3 =, richiamo dalla cronologia, passaggio scuro/chiaro e ritorno, navigazione alla scientifica e ritorno, calcolo da tastiera, tastierino compatto e apertura del menu compatto.
-- Immagini reali in `../checks/newstyle/`: sei modalità in entrambi i temi, base a 460 × 600 punti logici e cronologia con dati di esempio. Totale: 16 acquisizioni dall’applicazione. Il rapporto è `screenshot.checks.json`.
-- Corrette spaziature dei controlli nei due temi, ultima riga del tastierino Programmatore e accesso a costanti/memoria senza pannello laterale visibile.
-- `Calcolatrice.exe` è la copia della build di sviluppo verificata; hash in `build-info.json`. La build release non è stata eseguita.
+- Build: `cargo build --locked --offline`, successful with no warnings.
+- Rust tests: `cargo test --locked --offline`, 10 tests passed.
+- Executable checks: 44 passed, no failures. The previous 35 checks were extended with 9 interface checks using egui events: clicking 7 + 3 =, recalling history, switching from dark to light and back, navigating to Scientific and back, keyboard calculations, the compact keypad, and opening the compact menu.
+- Actual images in `../checks/newstyle/`: six modes in both themes, Standard at 460 × 600 logical points, and history with sample data. Total: 16 application captures. The report is `screenshot.checks.json`.
+- Fixed control spacing in both themes, the last row of the Programmer keypad, and access to constants/memory when the side panel is hidden.
+- `Calcolatrice.exe` is a copy of the verified development build; its hash is in `build-info.json`. A release build was not performed.
 
-Il controllo desktop ha restituito «Computer Use native pipe is unavailable». Le interazioni sono verificate nel sistema di eventi egui, non tramite input nativo Windows. Restano esclusi cambi online, equivalenza completa con l’app originale e salvataggio/riapertura tra processi. Lo stato personale non è stato utilizzato né modificato dalle verifiche.
+Desktop control returned “Computer Use native pipe is unavailable”. Interactions are checked through egui's event system rather than native Windows input. Online exchange rates, full equivalence with the original application, and saving/reopening across processes remain outside the verification scope. Personal state was neither used nor modified by these checks.
 
-Il confronto del 97% riportato nello storico riguarda la precedente grafica e il precedente riferimento; non si applica al nuovo stile.
+The 97% comparison recorded in the history below refers to the previous interface and reference image; it does not apply to the new style.
 
-# Storico — 14 novembre 2026
+# History — November 14, 2026
 
-## Eseguito
+## Completed
 
-- Compilazione Rust tramite rebuild_check: riuscita; eseguibile Windows x64 avviato.
-- Acquisizione reale delle sei modalità: base, scientifica, programmatore, finanziaria, unità e valute; immagini ispezionate. Corretto il display che nascondeva i tasti, adattate le righe dei tastierini e sostituite le icone mancanti.
-- Confronto diretto dell'immagine originale reference/picture-1.png con la schermata base aggiornata: rebuild_check circa 97%; confronto pixel sull'area comune: layout 98,45%, dettaglio 95,02%. Evidenza ev_f4f7a13c133d2140de99ad8686f1bb8c5e106643b0fdc051d80827628823cca7. Il riferimento contiene una cronologia personale; l'app parte con una cronologia vuota.
-- 35 controlli nell'eseguibile compilato, attivati da --screenshot: tutti passati. Coprono le azioni del tastierino, cambio segno durante la digitazione, continuazione dopo uguale, nuova cifra dopo uguale, CE, memoria, precisione decimale, interi oltre 2^53, overflow 64 bit, negazione/quadrato interi, precedenza, parentesi, percentuali, sin(30), combinazioni, input non valido, conversione Celsius/Fahrenheit, prestito a tasso zero, valore futuro, TIR e serializzazione dei dati.
-- Importazioni PE verificate: librerie di sistema Windows/OpenGL, nessuna directory CLR/.NET e nessuna dipendenza da runtime VC redistribuibile.
-- Tabelle dati: 340 unità in 26 gruppi e 126 costanti; verifica statica precedente conservata in verification.json.
+- Rust build through rebuild_check: successful; the Windows x64 executable launched.
+- Actual captures of all six modes: Standard, Scientific, Programmer, Financial, Units, and Currency; images inspected. Fixed the display obscuring the keys, adjusted keypad rows, and replaced missing icons.
+- Direct comparison of the original reference/picture-1.png with the updated Standard screen: approximately 97% with rebuild_check; pixel comparison over the shared area: layout 98.45%, detail 95.02%. Evidence ev_f4f7a13c133d2140de99ad8686f1bb8c5e106643b0fdc051d80827628823cca7. The reference contains personal history; the application starts with empty history.
+- All 35 checks in the compiled executable, activated by --screenshot, passed. They cover keypad actions, changing the sign while typing, continuing after equals, entering a new digit after equals, CE, memory, decimal precision, integers beyond 2^53, 64-bit overflow, integer negation/squaring, precedence, parentheses, percentages, sin(30), combinations, invalid input, Celsius/Fahrenheit conversion, a zero-interest loan, future value, IRR, and data serialization.
+- PE imports verified: Windows/OpenGL system libraries, no CLR/.NET directory, and no dependency on a redistributable VC runtime.
+- Data tables: 340 units in 26 groups and 126 constants; the earlier static verification is retained in verification.json.
 
-## Limiti
+## Limitations
 
-Questi controlli esercitano azioni dell'app e motore, ma non sono un collaudo automatico dei clic del mouse e non dimostrano l'equivalenza completa con l'originale. Sono ancora da confrontare i casi limite di Gamma, finanza non lineare e sequenze di percentuali. Cambi online e salvataggio/riapertura tra processi non sono stati provati. Il controllo mechanics di rebuild_check rimane esplicitamente incompleto.
+These checks exercise application actions and the engine, but do not automate mouse clicks or demonstrate full equivalence with the original. Edge cases involving Gamma, nonlinear finance, and sequences of percentages still require comparison. Online exchange rates and saving/reopening across processes were not tested. The rebuild_check mechanics check remains explicitly incomplete.
 
-La verifica iniziale ha usato la compilazione integrata disponibile. Dopo l'aggiornamento dell'icona, la compilazione diretta con `cargo build --locked` è riuscita. `cargo test` e `cargo build --release` non sono stati eseguiti. Calcolatrice.exe è una copia byte per byte della build di sviluppo effettivamente verificata.
+The initial verification used the available integrated build process. After the icon update, a direct build with `cargo build --locked` succeeded. `cargo test` and `cargo build --release` were not run. Calcolatrice.exe is a byte-for-byte copy of the development build that was actually verified.
 
-Le immagini e il report aggiornati sono in shots/. Non sono immagini simulate.
+The updated images and report are in shots/. These are actual screenshots, not simulated images.
 
-## Aggiornamento icona
+## Icon update
 
-Il 14 novembre 2026 sono stati incorporati i file forniti `reference/icon.ico` (risorsa dell'eseguibile Windows) e `reference/icon.png` (icona della finestra). Le copie in `assets/` sono identiche agli originali. L'icona estratta da `Calcolatrice.exe` corrisponde all'ICO fornito: 32 × 32 pixel, nessun pixel differente. Avvio e tutti i 35 controlli nell'eseguibile ricompilato riusciti; immagini e report di questa verifica sono in `../checks/icon-update/`. Hash e dimensioni del nuovo eseguibile sono in `build-info.json`.
+On November 14, 2026, the supplied `reference/icon.ico` (Windows executable resource) and `reference/icon.png` (window icon) were embedded. The copies in `assets/` are identical to the originals. The icon extracted from `Calcolatrice.exe` matches the supplied ICO: 32 × 32 pixels, with no differing pixels. Startup and all 35 checks passed in the rebuilt executable; images and the report from this verification are in `../checks/icon-update/`. The new executable's hash and size are in `build-info.json`.

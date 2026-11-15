@@ -1,9 +1,9 @@
-# Crediti
+# Credits
 
-Codice Rust e interfaccia riscritti autonomamente. Non sono distribuiti codice decompilato, loghi, immagini, risorse grafiche o chiavi API dell'app originale. Le tabelle numeriche di conversione e le regole matematiche sono documentate in MECHANICS.md.
+The Rust code and interface were independently rewritten. The numerical conversion tables and mathematical rules are documented in MECHANICS.md.
 
-Dipendenze open source dichiarate in Cargo.toml: eframe/egui (MIT o Apache-2.0), image (MIT o Apache-2.0), serde e serde_json (MIT o Apache-2.0), rust_decimal (MIT), ureq (MIT o Apache-2.0), winit su macOS (Apache-2.0). La build deve conservare le licenze delle versioni risolte.
+Open-source dependencies declared in Cargo.toml: eframe/egui (MIT or Apache-2.0), image (MIT or Apache-2.0), serde and serde_json (MIT or Apache-2.0), rust_decimal (MIT), ureq (MIT or Apache-2.0), and winit on macOS (Apache-2.0). Builds must retain the licenses for the resolved dependency versions.
 
-Cambio valuta: API pubblica Frankfurter, https://frankfurter.dev/ . Richiesta solo quando si preme Aggiorna tassi; nessuna chiave privata. Tassi di riferimento, data visibile, cache locale. Le valute disponibili dipendono dal fornitore.
+Currency conversion uses the public Frankfurter API, https://frankfurter.dev/. Requests are made only when **Update rates online** is clicked; no private key is used. Reference rates are displayed with their dates and cached locally. Available currencies depend on the provider.
 
-Il font Segoe UI viene letto dall’installazione Windows del computer; il file del font non viene redistribuito. Le icone di navigazione e dei comandi sono testo o disegni vettoriali del nuovo codice.
+The Segoe UI font is read from the computer's Windows installation; the font file is not redistributed. Navigation and command icons use text or vector drawings implemented in the new code.

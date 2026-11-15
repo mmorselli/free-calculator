@@ -1,40 +1,40 @@
-# Calcolatrice autonoma
+# Standalone Calculator
 
-Apri **Calcolatrice.exe** con un doppio clic. È un programma Windows x64 autonomo: non richiede Microsoft Store, .NET o Rust installati.
+Double-click **Calcolatrice.exe** to launch it. This is a standalone Windows x64 application: no Microsoft Store, .NET, or Rust installation is required.
 
-L’interfaccia è stata aggiornata seguendo i riferimenti in `reference/newstyle/dark` e `reference/newstyle/light`. I due temi usano tasti arrotondati e separati, numeri su superfici neutre, comandi azzurri, operatori arancioni e schede per la cronologia. Il pulsante sole/luna nella barra superiore cambia il tema; nelle Impostazioni puoi anche scegliere quello di sistema.
+The interface was updated using the designs in `reference/newstyle/dark` and `reference/newstyle/light`. Both themes feature separate rounded keys, numbers on neutral surfaces, blue commands, orange operators, and history cards. The sun/moon button in the top bar switches themes; Settings also offers a system theme option.
 
-Il menu laterale dà accesso alle sei modalità. Nella finestra compatta la cronologia si apre dal pulsante con l’orologio. Il menu espanso si sovrappone al contenuto per lasciare spazio al tastierino.
+The side menu provides access to all six modes. In the compact window, the clock button opens history. The expanded menu overlays the content to leave room for the keypad.
 
-## Funzioni
+## Features
 
-- Base: aritmetica decimale, percentuali, parentesi, tastiera, copia/incolla e precedenza configurabile.
-- Scientifica: trigonometria, DEG/RAD/GRAD, potenze, radici, logaritmi, fattoriale e 126 costanti.
-- Programmatore: interi a 64 bit, DEC/HEX/OCT/BIN, logica, rotazioni, shift e pannello bit/ASCII.
-- Finanziaria: tasse, ricarico, sconto, investimenti, rendite, prestiti, VAN e TIR.
-- Conversioni: 340 unità in 26 categorie, ricerca e preferiti.
-- Valute: tassi manuali oppure aggiornamento Frankfurter su richiesta, con cache e data.
-- Memoria multipla, statistiche, cronologia e preferenze locali.
+- Standard: decimal arithmetic, percentages, parentheses, keyboard input, copy/paste, and configurable operator precedence.
+- Scientific: trigonometry, DEG/RAD/GRAD, powers, roots, logarithms, factorials, and 126 constants.
+- Programmer: 64-bit integers, DEC/HEX/OCT/BIN, bitwise logic, rotations, shifts, and a bit/ASCII panel.
+- Financial: tax, markup, discount, investments, annuities, loans, NPV, and IRR.
+- Conversions: 340 units across 26 categories, search, and favorites.
+- Currencies: manual rates or on-demand Frankfurter updates, with a cache and rate dates.
+- Multiple memory slots, statistics, history, and local preferences.
 
-I dati vengono salvati in `calcolatrice-dati.json` accanto al programma: usa una cartella scrivibile. Non vengono fatte richieste di rete all’avvio. Invio calcola, Esc cancella, Backspace elimina una cifra; Ctrl+C e Ctrl+V copiano e incollano. Mem. apre i comandi della memoria.
+Data is saved in `calcolatrice-dati.json` beside the application, so use a writable folder. No network requests are made at startup. Enter calculates, Esc clears, and Backspace deletes a digit; Ctrl+C and Ctrl+V copy and paste. The memory button opens the memory commands.
 
-## Lingue
+## Languages
 
-In **Impostazioni → Lingua** puoi scegliere **Lingua di sistema**, **English** o **Italiano**. La scelta viene applicata subito e salvata. La lingua predefinita è quella di sistema; se non è disponibile una traduzione compatibile, viene usato l’inglese.
+In **Settings → Language**, choose **System language**, **English**, or **Italiano**. Your choice is applied immediately and saved. The default follows the system language; if no compatible translation is available, English is used.
 
-Le stringhe si trovano in `languages/en.json` e `languages/it.json`. Puoi personalizzare anche l’inglese e applicare le modifiche con **Ricarica file di lingua**. Le voci mancanti usano l’inglese; un inglese di riserva è incorporato nell’eseguibile. Distribuisci la cartella `languages` insieme al programma. Formato dei file e istruzioni per aggiungere altre lingue in [languages/README.md](languages/README.md).
+Strings are stored in `languages/en.json` and `languages/it.json`. English can also be customized; use **Reload language files** to apply changes. Missing entries fall back to English, and a backup English catalog is embedded in the executable. Distribute the `languages` folder with the application. See [languages/README.md](languages/README.md) for the file format and instructions for adding languages.
 
-## Verifica dell’aggiornamento — 15 novembre 2026
+## Update verification — November 15, 2026
 
-Compilazione riuscita, 20 test Rust e 44 controlli nell’eseguibile superati. I test coprono anche lingua di sistema, varianti regionali, scelta salvata, file mancanti o non validi e personalizzazione dell’inglese. I controlli nell’eseguibile includono 9 verifiche di interazione con eventi puntatore/tastiera instradati da egui.
+The build succeeded, with 20 Rust tests and 44 executable checks passing. The tests also cover the system language, regional variants, saved selections, missing or invalid files, and English customization. The executable checks include 9 interaction checks using pointer and keyboard events routed through egui.
 
-Le 34 immagini reali in `../checks/i18n/` coprono tutte le modalità nei due temi e nelle due lingue, la finestra minima, la cronologia con dati di prova e le opzioni della lingua. Il controllo desktop nativo non era disponibile: non sono stati verificati clic a livello Windows. Dettagli in TESTING.md.
+The 34 actual screenshots in `../checks/i18n/` cover every mode in both themes and languages, the minimum window size, history with test data, and language options. Native desktop control was unavailable, so Windows-level clicks were not tested. See TESTING.md for details.
 
-L’eseguibile consegnato è la build di sviluppo verificata, compilata con `cargo build --locked --offline`. La build release ottimizzata non è stata eseguita.
+The supplied executable is the verified development build, compiled with `cargo build --locked --offline`. An optimized release build was not performed.
 
-## Ricompilazione
+## Rebuilding
 
-Per modificare il sorgente servono Rust stabile, toolchain MSVC e Windows SDK:
+To modify and build the source, you need stable Rust, the MSVC toolchain, and the Windows SDK:
 
 ```powershell
 cargo build --locked
@@ -42,12 +42,12 @@ cargo test --locked
 cargo build --release --locked
 ```
 
-Il runtime C è collegato staticamente nella configurazione MSVC x64. Le icone sono incorporate: `assets/icon.ico` per Windows e `assets/icon.png` per la finestra. Non occorre distribuirle separatamente.
+The MSVC x64 configuration links the C runtime statically. Icons are embedded: `assets/icon.ico` for Windows and `assets/icon.png` for the application window. They do not need to be distributed separately.
 
-Per acquisire tutte le schermate e rieseguire i 44 controlli:
+To capture all screenshots and rerun the 44 checks:
 
 ```powershell
 .\Calcolatrice.exe --screenshot ..\checks\i18n\screenshot.png
 ```
 
-La modalità screenshot usa uno stato isolato: non legge né modifica i dati personali, non si connette a Internet, salva immagini e report e poi esce. I calcoli di esempio compaiono soltanto nelle immagini di verifica della cronologia.
+Screenshot mode uses an isolated state: it neither reads nor modifies personal data, does not connect to the Internet, saves images and a report, then exits. Sample calculations appear only in the history verification screenshots.

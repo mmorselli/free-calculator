@@ -1,14 +1,14 @@
-# File di lingua
+# Language files
 
-La cartella `languages` deve trovarsi accanto a `Calcolatrice.exe`. Sono inclusi `en.json` (inglese) e `it.json` (italiano), entrambi modificabili senza ricompilare l'applicazione.
+The `languages` folder must be next to `Calcolatrice.exe`. It includes `en.json` (English) and `it.json` (Italian), both of which can be edited without rebuilding the application.
 
-In **Impostazioni → Lingua** puoi scegliere la lingua di sistema oppure una lingua specifica. La scelta viene salvata nelle preferenze e applicata subito. Alla prima apertura, anche con preferenze precedenti prive di questa opzione, viene usata la lingua di sistema.
+In **Settings → Language**, select the system language or a specific language. Your choice is saved in preferences and applied immediately. The system language is used on first launch, including when loading older preferences that do not contain this option.
 
-Su Windows viene letta la prima lingua preferita dell'interfaccia. Si cerca prima il codice completo, poi la lingua principale: per esempio `it-IT` e `it-CH` usano `it.json` se non esiste un file specifico. Se non è disponibile una lingua compatibile, viene usato l'inglese.
+On Windows, the first preferred interface language is read. The application first looks for the full locale code, then its parent language: for example, `it-IT` and `it-CH` use `it.json` if no specific file exists. If no compatible language is available, English is used.
 
-## Personalizzare le stringhe
+## Customizing strings
 
-I file sono JSON in UTF-8. `name` è il nome mostrato nel selettore; `strings` contiene le coppie chiave/valore. Modifica i valori a destra, lasciando invariate le chiavi:
+The files use UTF-8 JSON. `name` is the name shown in the selector; `strings` contains the key/value pairs. Edit the values on the right and leave the keys unchanged:
 
 ```json
 {
@@ -20,16 +20,16 @@ I file sono JSON in UTF-8. `name` è il nome mostrato nel selettore; `strings` c
 }
 ```
 
-Anche `en.json` personalizza le stringhe: l'inglese incorporato nel programma è soltanto la base di ripiego. Per ogni voce mancante si usa prima il valore di `en.json`, poi quello inglese incorporato. L'applicazione funziona in inglese anche senza la cartella `languages`.
+The strings in `en.json` are customizable too: the English embedded in the application is only the fallback baseline. For each missing entry, the value from `en.json` is used first, followed by the embedded English value. The application works in English even without the `languages` folder.
 
-Mantieni i segnaposto come `{0}` e `{1}`: puoi cambiarne l'ordine, ma non eliminarli o rinominarli. Nei testi su più righe usa `\n`. Le voci vuote o con segnaposto errati vengono ignorate; un file JSON non valido viene ignorato per intero. Le Impostazioni mostrano eventuali problemi.
+Keep placeholders such as `{0}` and `{1}`: you may reorder them, but must not remove or rename them. Use `\n` for line breaks. Empty entries or entries with incorrect placeholders are ignored; an invalid JSON file is ignored entirely. Settings displays any problems.
 
-Dopo le modifiche, premi **Ricarica file di lingua** nelle Impostazioni oppure riavvia l'applicazione. Le formule, i simboli delle unità, i codici valuta e i dati inseriti dall'utente conservano il loro significato indipendentemente dalle etichette tradotte.
+After editing, click **Reload language files** in Settings or restart the application. Formulas, unit symbols, currency codes, and user-entered data retain their meaning regardless of the translated labels.
 
-## Aggiungere una lingua
+## Adding a language
 
-Copia `en.json`, assegna un codice lingua al nome del file (per esempio `fr.json` o `pt-BR.json`), modifica `name` e traduci i valori. Ricaricando i file, la nuova lingua compare automaticamente nel selettore. Le traduzioni possono essere parziali grazie al ripiego sull'inglese.
+Copy `en.json`, use a language code as the filename (for example, `fr.json` or `pt-BR.json`), update `name`, and translate the values. After reloading the files, the new language appears automatically in the selector. Translations can be partial because missing entries fall back to English.
 
-## Esecuzione dal sorgente
+## Running from source
 
-Dopo una compilazione, copia questa cartella accanto all'eseguibile generato (`target/debug/languages` oppure `target/release/languages`). Il percorso viene sempre risolto rispetto all'eseguibile, non alla cartella da cui lo avvii. Per distribuire l'applicazione includi `Calcolatrice.exe` e la cartella `languages`.
+After building, copy this folder next to the generated executable (`target/debug/languages` or `target/release/languages`). The path is always resolved relative to the executable, not the directory from which it is launched. To distribute the application, include `Calcolatrice.exe` and the `languages` folder.

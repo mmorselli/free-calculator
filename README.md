@@ -124,4 +124,4 @@ checks/             Retained verification reports and screenshots
 reference/newstyle/ Light and dark design references
 ```
 
-Further documentation: [Italian application guide](app/README.md), [language file guide](app/languages/README.md), [calculation notes](app/MECHANICS.md), and [credits](app/CREDITS.md).
+Further documentation: [application guide](app/README.md), [language file guide](app/languages/README.md), [calculation notes](app/MECHANICS.md), and [credits](app/CREDITS.md).
