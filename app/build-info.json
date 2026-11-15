@@ -1,0 +1,21 @@
+﻿{
+    "date":  "2026-11-15",
+    "profile":  "dev",
+    "platform":  "windows-x86_64",
+    "sha256":  "8461edbf562a248af3f7865f365d8e2ac6d822053ee0356a86ddcd37e1018605",
+    "bytes":  14795264,
+    "smoke_checks":  44,
+    "unit_tests":  20,
+    "visual_scenarios":  34,
+    "languages":  [
+                      "en",
+                      "it"
+                  ],
+    "default_language":  "system",
+    "fallback_language":  "en",
+    "language_directory":  "languages",
+    "icon":  "assets/icon.ico",
+    "window_icon":  "assets/icon.png",
+    "smoke_report":  "../checks/i18n/screenshot.checks.json",
+    "native_ui_tested":  false
+}

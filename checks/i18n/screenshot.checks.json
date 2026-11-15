@@ -1,0 +1,273 @@
+{
+  "checks": [
+    {
+      "actual": "402",
+      "expected": "402",
+      "name": "basic addition",
+      "passed": true
+    },
+    {
+      "actual": "0.3",
+      "expected": "0.3",
+      "name": "exact decimal",
+      "passed": true
+    },
+    {
+      "actual": "14",
+      "expected": "14",
+      "name": "precedence",
+      "passed": true
+    },
+    {
+      "actual": "20",
+      "expected": "20",
+      "name": "parentheses",
+      "passed": true
+    },
+    {
+      "actual": "220",
+      "expected": "220",
+      "name": "percentage",
+      "passed": true
+    },
+    {
+      "actual": "0.5",
+      "expected": "0.5",
+      "name": "scientific sine",
+      "passed": true
+    },
+    {
+      "actual": "10",
+      "expected": "10",
+      "name": "scientific combinations",
+      "passed": true
+    },
+    {
+      "actual": "9007199254740994",
+      "expected": "9007199254740994",
+      "name": "integer precision",
+      "passed": true
+    },
+    {
+      "actual": "-9223372036854775808",
+      "expected": "-9223372036854775808",
+      "name": "integer wrap",
+      "passed": true
+    },
+    {
+      "actual": "-9007199254740993",
+      "expected": "-9007199254740993",
+      "name": "integer negation",
+      "passed": true
+    },
+    {
+      "actual": "10000000200000001",
+      "expected": "10000000200000001",
+      "name": "integer square",
+      "passed": true
+    },
+    {
+      "actual": "402",
+      "expected": "402",
+      "name": "keypad addition",
+      "passed": true
+    },
+    {
+      "actual": "410",
+      "expected": "410",
+      "name": "continue after equals",
+      "passed": true
+    },
+    {
+      "actual": "7",
+      "expected": "7",
+      "name": "fresh number after equals",
+      "passed": true
+    },
+    {
+      "actual": "17",
+      "expected": "17",
+      "name": "clear current entry",
+      "passed": true
+    },
+    {
+      "actual": "20",
+      "expected": "20",
+      "name": "memory add and recall",
+      "passed": true
+    },
+    {
+      "actual": "-52",
+      "expected": "-52",
+      "name": "sign then more digits",
+      "passed": true
+    },
+    {
+      "actual": "5",
+      "expected": "5",
+      "name": "toggle sign twice",
+      "passed": true
+    },
+    {
+      "actual": "-40",
+      "expected": "-40",
+      "name": "sign in expression",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "memory clear",
+      "passed": true
+    },
+    {
+      "actual": "120",
+      "expected": "120",
+      "name": "tax action",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"Espressione incompleta\")",
+      "expected": "error",
+      "name": "invalid input: (",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"Espressione incompleta\")",
+      "expected": "error",
+      "name": "invalid input: sin(",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"La funzione richiede parentesi\")",
+      "expected": "error",
+      "name": "invalid input: sin",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"Risultato non definito o fuori intervallo\")",
+      "expected": "error",
+      "name": "invalid input: 1/0",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"Espressione incompleta\")",
+      "expected": "error",
+      "name": "invalid input: 2+",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"La funzione richiede parentesi\")",
+      "expected": "error",
+      "name": "invalid input: hello",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"Numero non valido\")",
+      "expected": "error",
+      "name": "invalid input: 1..3",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"Manca un operatore\")",
+      "expected": "error",
+      "name": "invalid input: 1;2",
+      "passed": true
+    },
+    {
+      "actual": "Err(\"Risultato non definito o fuori intervallo\")",
+      "expected": "error",
+      "name": "invalid input: sqrt(-1)",
+      "passed": true
+    },
+    {
+      "actual": 31.999999999999986,
+      "expected": 32.0,
+      "name": "temperature",
+      "passed": true
+    },
+    {
+      "actual": 100.0,
+      "expected": 100.0,
+      "name": "zero-interest loan",
+      "passed": true
+    },
+    {
+      "actual": 1126.8250301319697,
+      "expected": 1126.8250301319697,
+      "name": "future value",
+      "passed": true
+    },
+    {
+      "actual": 0.10000000037753008,
+      "expected": 0.1,
+      "name": "cash-flow IRR",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "saved state serialization",
+      "passed": true
+    },
+    {
+      "actual": "10",
+      "expected": "10",
+      "name": "UI pointer: 7 + 3 =",
+      "passed": true
+    },
+    {
+      "actual": "10",
+      "expected": "10",
+      "name": "UI history recall",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "UI dark to light",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "UI light to dark",
+      "passed": true
+    },
+    {
+      "actual": "Scientific",
+      "expected": "Scientific",
+      "name": "UI scientific navigation",
+      "passed": true
+    },
+    {
+      "actual": "Basic",
+      "expected": "Basic",
+      "name": "UI back to basic",
+      "passed": true
+    },
+    {
+      "actual": "20",
+      "expected": "20",
+      "name": "UI keyboard calculation",
+      "passed": true
+    },
+    {
+      "actual": "7",
+      "expected": "7",
+      "name": "UI compact keypad",
+      "passed": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "UI compact menu opens",
+      "passed": true
+    }
+  ],
+  "count": 44,
+  "failures": 0,
+  "kind": "built-application smoke checks",
+  "passed": true,
+  "scope": "Calculator actions, engine and egui pointer/keyboard event routing in the executable. Native OS input and live exchange rates are not tested."
+}

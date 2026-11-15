@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "Molar Mass Constant",
+    "group": "AdoptedValues",
+    "value": 0.001,
+    "symbol": "Mᵤ",
+    "unit": "kg·mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_001b"
+  },
+  {
+    "name": "Molar Mass Of Carbon12",
+    "group": "AdoptedValues",
+    "value": 0.012,
+    "symbol": "M(C¹²)",
+    "unit": "kg·mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_003b"
+  },
+  {
+    "name": "Standard Acceleration Due To Gravity",
+    "group": "AdoptedValues",
+    "value": 9.80665,
+    "symbol": "g",
+    "unit": "m·s⁻²",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_005b"
+  },
+  {
+    "name": "Standard Atmosphere",
+    "group": "AdoptedValues",
+    "value": 101325,
+    "symbol": "atm",
+    "unit": "Pa",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_007b"
+  },
+  {
+    "name": "Astronomical Unit",
+    "group": "Astrophysical",
+    "value": 149597870700,
+    "symbol": "au",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_009b"
+  },
+  {
+    "name": "Cosmic Background Radiation Temperature",
+    "group": "Astrophysical",
+    "value": 2.725,
+    "symbol": "Tₒ",
+    "unit": "K",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_00bb"
+  },
+  {
+    "name": "Earth Day",
+    "group": "Astrophysical",
+    "value": 86164.09053,
+    "symbol": "d",
+    "unit": "s",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_00db"
+  },
+  {
+    "name": "Earth Mass",
+    "group": "Astrophysical",
+    "value": 5.9722e+24,
+    "symbol": "Mₑ",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_00fb"
+  },
+  {
+    "name": "Earth Radius",
+    "group": "Astrophysical",
+    "value": 6378137,
+    "symbol": "Rₑ",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_011b"
+  },
+  {
+    "name": "Earth Year Sidereal",
+    "group": "Astrophysical",
+    "value": 31558149.8,
+    "symbol": "yr",
+    "unit": "s",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_013c"
+  },
+  {
+    "name": "Earth Year Tropical",
+    "group": "Astrophysical",
+    "value": 31556925.2,
+    "symbol": "yr",
+    "unit": "s",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_015d"
+  },
+  {
+    "name": "Jansky",
+    "group": "Astrophysical",
+    "value": 1e-26,
+    "symbol": "Jy",
+    "unit": "W·m⁻²·Hz⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_017e"
+  },
+  {
+    "name": "Light Year",
+    "group": "Astrophysical",
+    "value": 9460730472580800,
+    "symbol": "ly",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_019f"
+  },
+  {
+    "name": "Parsec",
+    "group": "Astrophysical",
+    "value": 30856802500000000,
+    "symbol": "pc",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_01c0"
+  },
+  {
+    "name": "Schwarzschild Radius Of The Earth",
+    "group": "Astrophysical",
+    "value": 0.00887005622,
+    "symbol": "2GMₑ/c²",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_01e1"
+  },
+  {
+    "name": "Schwarzschild Radius Of The Sun",
+    "group": "Astrophysical",
+    "value": 2953.25008,
+    "symbol": "2GMs/c²",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0202"
+  },
+  {
+    "name": "Solar Luminosity",
+    "group": "Astrophysical",
+    "value": 3.839e+26,
+    "symbol": "Ls",
+    "unit": "W",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0223"
+  },
+  {
+    "name": "Solar Mass",
+    "group": "Astrophysical",
+    "value": 1.98892e+30,
+    "symbol": "Ms",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0244"
+  },
+  {
+    "name": "Solar Radius",
+    "group": "Astrophysical",
+    "value": 695500000,
+    "symbol": "Rs",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0265"
+  },
+  {
+    "name": "Solar Surface Temperature",
+    "group": "Astrophysical",
+    "value": 5778,
+    "symbol": "Ts",
+    "unit": "K",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0286"
+  },
+  {
+    "name": "Bohr Radius",
+    "group": "AtomicAndNuclear1",
+    "value": 5.2917721092e-11,
+    "symbol": "a₀",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_02a7"
+  },
+  {
+    "name": "Classical Electron Radius",
+    "group": "AtomicAndNuclear1",
+    "value": 2.8179403267e-15,
+    "symbol": "rₑ",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_02c8"
+  },
+  {
+    "name": "Compton Wavelength",
+    "group": "AtomicAndNuclear1",
+    "value": 2.4263102389e-12,
+    "symbol": "λₑ",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_02e9"
+  },
+  {
+    "name": "Electron Gyromagnetic Ratio",
+    "group": "AtomicAndNuclear1",
+    "value": 176085970800,
+    "symbol": "γₑ",
+    "unit": "s⁻¹·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_030a"
+  },
+  {
+    "name": "Electron Mass",
+    "group": "AtomicAndNuclear1",
+    "value": 9.10938291e-31,
+    "symbol": "mₑ",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_032b"
+  },
+  {
+    "name": "Electron Magnetic Moment",
+    "group": "AtomicAndNuclear1",
+    "value": -9.2847643e-24,
+    "symbol": "μₑ",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_034c"
+  },
+  {
+    "name": "Fermi Coupling Constant",
+    "group": "AtomicAndNuclear1",
+    "value": 0.00001166364,
+    "symbol": "G/(ħc)³",
+    "unit": "GeV⁻²",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_036d"
+  },
+  {
+    "name": "Fine Structure Constant",
+    "group": "AtomicAndNuclear1",
+    "value": 0.0072973525698,
+    "symbol": "α",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_038a"
+  },
+  {
+    "name": "Hartree Energy",
+    "group": "AtomicAndNuclear1",
+    "value": 4.35974434e-18,
+    "symbol": "Eh",
+    "unit": "J",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_03ab"
+  },
+  {
+    "name": "Quantum Of Circulation",
+    "group": "AtomicAndNuclear1",
+    "value": 0.0003636947552,
+    "symbol": "h/2mₑ",
+    "unit": "m²·s⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_03cc"
+  },
+  {
+    "name": "Rydberg Constant",
+    "group": "AtomicAndNuclear1",
+    "value": 10973731.568539,
+    "symbol": "R∞",
+    "unit": "m⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_03ed"
+  },
+  {
+    "name": "Thomson Cross Section",
+    "group": "AtomicAndNuclear1",
+    "value": 6.652458734e-29,
+    "symbol": "8πrₑ²/3",
+    "unit": "m²",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_040e"
+  },
+  {
+    "name": "Weak Mixing Angle",
+    "group": "AtomicAndNuclear1",
+    "value": 0.2223,
+    "symbol": "sin²θw",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_042b"
+  },
+  {
+    "name": "Alpha Particle Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 6.64465675e-27,
+    "symbol": "mα",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_044c"
+  },
+  {
+    "name": "Deuteron Magnetic Moment",
+    "group": "AtomicAndNuclear2",
+    "value": 4.33073489e-27,
+    "symbol": "μd",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_046d"
+  },
+  {
+    "name": "Deuteron Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 3.34358348e-27,
+    "symbol": "md",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_048e"
+  },
+  {
+    "name": "Helion Magnetic Moment",
+    "group": "AtomicAndNuclear2",
+    "value": -1.074617486e-26,
+    "symbol": "μh",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_04af"
+  },
+  {
+    "name": "Helion Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 5.00641234e-27,
+    "symbol": "mh",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_04d0"
+  },
+  {
+    "name": "Muon Compton Wavelength",
+    "group": "AtomicAndNuclear2",
+    "value": 1.173444103e-14,
+    "symbol": "λμ",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_04f1"
+  },
+  {
+    "name": "Muon Magnetic Moment",
+    "group": "AtomicAndNuclear2",
+    "value": -4.49044807e-26,
+    "symbol": "μμ",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0512"
+  },
+  {
+    "name": "Muon Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 1.883531475e-28,
+    "symbol": "mμ",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0533"
+  },
+  {
+    "name": "Neutron Compton Wavelength",
+    "group": "AtomicAndNuclear2",
+    "value": 1.3195909068e-15,
+    "symbol": "λn",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0554"
+  },
+  {
+    "name": "Neutron Gyromagnetic Ratio",
+    "group": "AtomicAndNuclear2",
+    "value": 183247179,
+    "symbol": "γn",
+    "unit": "s⁻¹·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0575"
+  },
+  {
+    "name": "Neutron Magnetic Moment",
+    "group": "AtomicAndNuclear2",
+    "value": -9.6623647e-27,
+    "symbol": "μn",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0596"
+  },
+  {
+    "name": "Neutron Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 1.674927351e-27,
+    "symbol": "mn",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_05b7"
+  },
+  {
+    "name": "Proton Compton Wavelength",
+    "group": "AtomicAndNuclear2",
+    "value": 1.32140985623e-15,
+    "symbol": "λp",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_05d8"
+  },
+  {
+    "name": "Proton Gyromagnetic Ratio",
+    "group": "AtomicAndNuclear2",
+    "value": 267522200.5,
+    "symbol": "γp",
+    "unit": "s⁻¹·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_05f9"
+  },
+  {
+    "name": "Proton Magnetic Moment",
+    "group": "AtomicAndNuclear2",
+    "value": 1.410606743e-26,
+    "symbol": "μp",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_061a"
+  },
+  {
+    "name": "Proton Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 1.672621777e-27,
+    "symbol": "mp",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_063b"
+  },
+  {
+    "name": "Tau Compton Wavelength",
+    "group": "AtomicAndNuclear2",
+    "value": 6.97787e-16,
+    "symbol": "λτ",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_065c"
+  },
+  {
+    "name": "Tau Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 3.16747e-27,
+    "symbol": "mτ",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_067d"
+  },
+  {
+    "name": "Triton Magnetic Moment",
+    "group": "AtomicAndNuclear2",
+    "value": 1.504609447e-26,
+    "symbol": "μt",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_069e"
+  },
+  {
+    "name": "Triton Mass",
+    "group": "AtomicAndNuclear2",
+    "value": 5.0073563e-27,
+    "symbol": "mt",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_06bf"
+  },
+  {
+    "name": "Feigenbaum Constant Alpha",
+    "group": "ChaosTheory",
+    "value": 2.5029078750958926,
+    "symbol": "α",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_06dc"
+  },
+  {
+    "name": "Feigenbaum Constant Delta",
+    "group": "ChaosTheory",
+    "value": 4.66920160910299,
+    "symbol": "δ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_06f9"
+  },
+  {
+    "name": "Catalans Constant",
+    "group": "Combinatorics",
+    "value": 0.915965594177219,
+    "symbol": "G",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0716"
+  },
+  {
+    "name": "Gauss Kuzmin Wirsing Constant",
+    "group": "Combinatorics",
+    "value": 0.30366300289873266,
+    "symbol": "λ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0733"
+  },
+  {
+    "name": "Lengyels Constant",
+    "group": "Combinatorics",
+    "value": 1.0986858055,
+    "symbol": "Λ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0750"
+  },
+  {
+    "name": "Liebs Square Ice Constant",
+    "group": "Combinatorics",
+    "value": 1.5396007178,
+    "symbol": "LSI",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_076d"
+  },
+  {
+    "name": "Bohr Magneton",
+    "group": "Electromagnetic",
+    "value": 9.27400968e-24,
+    "symbol": "μB",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_078e"
+  },
+  {
+    "name": "Conductance Quantum",
+    "group": "Electromagnetic",
+    "value": 0.000077480917346,
+    "symbol": "G₀",
+    "unit": "S",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_07af"
+  },
+  {
+    "name": "Coulombs Constant",
+    "group": "Electromagnetic",
+    "value": 8987551787.368176,
+    "symbol": "kₑ",
+    "unit": "N·m²·C⁻²",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_07d0"
+  },
+  {
+    "name": "Electric Constant",
+    "group": "Electromagnetic",
+    "value": 8.854187817620389e-12,
+    "symbol": "ε₀",
+    "unit": "F·m⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_07f1"
+  },
+  {
+    "name": "Elementary Electron Charge",
+    "group": "Electromagnetic",
+    "value": 1.602176565e-19,
+    "symbol": "e",
+    "unit": "C",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0812"
+  },
+  {
+    "name": "Impedance Of Vacuum",
+    "group": "Electromagnetic",
+    "value": 376.73031346177066,
+    "symbol": "Z₀",
+    "unit": "Ω",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0833"
+  },
+  {
+    "name": "Inverse Conductance Quantum",
+    "group": "Electromagnetic",
+    "value": 12906.4037217,
+    "symbol": "G₀⁻¹",
+    "unit": "Ω",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0854"
+  },
+  {
+    "name": "Josephson Constant",
+    "group": "Electromagnetic",
+    "value": 483597870000000,
+    "symbol": "KJ",
+    "unit": "Hz·V⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0875"
+  },
+  {
+    "name": "Magnetic Constant",
+    "group": "Electromagnetic",
+    "value": 0.0000012566370614359173,
+    "symbol": "μ₀",
+    "unit": "N·A⁻²",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0896"
+  },
+  {
+    "name": "Magnetic Flux Quantum",
+    "group": "Electromagnetic",
+    "value": 2.067833758e-15,
+    "symbol": "ϕ₀",
+    "unit": "Wb",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_08b7"
+  },
+  {
+    "name": "Nuclear Magneton",
+    "group": "Electromagnetic",
+    "value": 5.05078353e-27,
+    "symbol": "μN",
+    "unit": "J·T⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_08d8"
+  },
+  {
+    "name": "Von Klitzing Constant",
+    "group": "Electromagnetic",
+    "value": 25812.8074434,
+    "symbol": "RK",
+    "unit": "Ω",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_08f9"
+  },
+  {
+    "name": "Aperys Constant",
+    "group": "Mathematical",
+    "value": 1.2020569031595942,
+    "symbol": "ζ(3)",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0916"
+  },
+  {
+    "name": "Pi",
+    "group": "Mathematical",
+    "value": 3.141592653589793,
+    "symbol": "π",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0933"
+  },
+  {
+    "name": "Backhouses Constant",
+    "group": "Mathematical",
+    "value": 1.4560749485826896,
+    "symbol": "B",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0950"
+  },
+  {
+    "name": "Cahens Constant",
+    "group": "Mathematical",
+    "value": 0.6434105463,
+    "symbol": "C",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_096d"
+  },
+  {
+    "name": "Euler Mascheroni Constant",
+    "group": "Mathematical",
+    "value": 0.5772156649015329,
+    "symbol": "γ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_098a"
+  },
+  {
+    "name": "Eulers Number",
+    "group": "Mathematical",
+    "value": 2.718281828459045,
+    "symbol": "e",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_09a7"
+  },
+  {
+    "name": "Golden Ratio",
+    "group": "Mathematical",
+    "value": 1.618033988749895,
+    "symbol": "φ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_09c4"
+  },
+  {
+    "name": "Laplace Limit",
+    "group": "Mathematical",
+    "value": 0.6627434193491816,
+    "symbol": "L",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_09e1"
+  },
+  {
+    "name": "Sierpinskis Constant",
+    "group": "Mathematical",
+    "value": 2.5849817595792532,
+    "symbol": "K",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_09fe"
+  },
+  {
+    "name": "Universal Parabolic Constant",
+    "group": "Mathematical",
+    "value": 2.295587149392638,
+    "symbol": "P₂",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0a1b"
+  },
+  {
+    "name": "Costante β (analisi)",
+    "group": "MathematicalAnalysis",
+    "value": 0.2801694990238691,
+    "symbol": "β",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0a38"
+  },
+  {
+    "name": "Fransen Robinson Constant",
+    "group": "MathematicalAnalysis",
+    "value": 2.8077702420285195,
+    "symbol": "F",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0a55"
+  },
+  {
+    "name": "Omega Constant",
+    "group": "MathematicalAnalysis",
+    "value": 0.5671432904097838,
+    "symbol": "Ω",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0a72"
+  },
+  {
+    "name": "Planck Charge",
+    "group": "NaturalUnits",
+    "value": 1.875545956e-18,
+    "symbol": "qᵨ",
+    "unit": "C",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0a94"
+  },
+  {
+    "name": "Planck Length",
+    "group": "NaturalUnits",
+    "value": 1.616199e-35,
+    "symbol": "lᵨ",
+    "unit": "m",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0ab6"
+  },
+  {
+    "name": "Planck Mass",
+    "group": "NaturalUnits",
+    "value": 2.17651e-8,
+    "symbol": "mᵨ",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0ad8"
+  },
+  {
+    "name": "Planck Temperature",
+    "group": "NaturalUnits",
+    "value": 1.416833e+32,
+    "symbol": "Tᵨ",
+    "unit": "K",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0afa"
+  },
+  {
+    "name": "Planck Time",
+    "group": "NaturalUnits",
+    "value": 5.39106e-44,
+    "symbol": "tᵨ",
+    "unit": "s",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0b1c"
+  },
+  {
+    "name": "Alladi Grinstead Constant",
+    "group": "NumberTheory",
+    "value": 0.8093940205,
+    "symbol": "AG",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0b3a"
+  },
+  {
+    "name": "Bruns Constant For Prime Quadruplets",
+    "group": "NumberTheory",
+    "value": 0.87058838,
+    "symbol": "B₄",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0b58"
+  },
+  {
+    "name": "Bruns Constant For Twin Primes",
+    "group": "NumberTheory",
+    "value": 1.9021605823,
+    "symbol": "B₂",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0b76"
+  },
+  {
+    "name": "Embree Trefethen Constant",
+    "group": "NumberTheory",
+    "value": 0.70258,
+    "symbol": "β*",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0b94"
+  },
+  {
+    "name": "Erdos Borwein Constant",
+    "group": "NumberTheory",
+    "value": 1.6066951524152917,
+    "symbol": "E",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0bb2"
+  },
+  {
+    "name": "Golomb Dickman Constant",
+    "group": "NumberTheory",
+    "value": 0.6243299885435508,
+    "symbol": "λ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0bd0"
+  },
+  {
+    "name": "Hafner Sarnak Mc Curley Constant",
+    "group": "NumberTheory",
+    "value": 0.353236371854996,
+    "symbol": "σ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0bee"
+  },
+  {
+    "name": "Khinchins Constant",
+    "group": "NumberTheory",
+    "value": 2.6854520010653062,
+    "symbol": "K₀",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0c0c"
+  },
+  {
+    "name": "Landau Ramanujan Constant",
+    "group": "NumberTheory",
+    "value": 0.7642236535892206,
+    "symbol": "K",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0c2a"
+  },
+  {
+    "name": "Levys Constant",
+    "group": "NumberTheory",
+    "value": 3.2758229187218113,
+    "symbol": "γ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0c48"
+  },
+  {
+    "name": "Meissel Mertens Constant",
+    "group": "NumberTheory",
+    "value": 0.26149721284764277,
+    "symbol": "M₁",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0c66"
+  },
+  {
+    "name": "Mills Constant",
+    "group": "NumberTheory",
+    "value": 1.3063778838630806,
+    "symbol": "θ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0c84"
+  },
+  {
+    "name": "Mrb Constant",
+    "group": "NumberTheory",
+    "value": 1.6066951524152917,
+    "symbol": "M",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0ca2"
+  },
+  {
+    "name": "Nivens Constant",
+    "group": "NumberTheory",
+    "value": 1.7052111401053678,
+    "symbol": "N",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0cc0"
+  },
+  {
+    "name": "Plastic Constant",
+    "group": "NumberTheory",
+    "value": 1.324717957244746,
+    "symbol": "ρ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0cde"
+  },
+  {
+    "name": "Porters Constant",
+    "group": "NumberTheory",
+    "value": 1.4670780794,
+    "symbol": "P",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0cfc"
+  },
+  {
+    "name": "Ramanujan Soldner Constant",
+    "group": "NumberTheory",
+    "value": 1.451369234883381,
+    "symbol": "μ",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0d1a"
+  },
+  {
+    "name": "Twin Prime Constant",
+    "group": "NumberTheory",
+    "value": 0.6601618158468696,
+    "symbol": "C₂",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0d38"
+  },
+  {
+    "name": "Viswanaths Constant",
+    "group": "NumberTheory",
+    "value": 1.13198824,
+    "symbol": "V",
+    "unit": "",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0d56"
+  },
+  {
+    "name": "Atomic Mass Unit",
+    "group": "PhysicoChemical",
+    "value": 1.660538921e-27,
+    "symbol": "u",
+    "unit": "kg",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0d78"
+  },
+  {
+    "name": "Avagadros Number",
+    "group": "PhysicoChemical",
+    "value": 6.02214129e+23,
+    "symbol": "NA",
+    "unit": "mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0d9a"
+  },
+  {
+    "name": "Boltzmann Constant",
+    "group": "PhysicoChemical",
+    "value": 1.3806488e-23,
+    "symbol": "k",
+    "unit": "J·K⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0dbc"
+  },
+  {
+    "name": "Faraday Constant",
+    "group": "PhysicoChemical",
+    "value": 96485.3365,
+    "symbol": "F",
+    "unit": "C·mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0dde"
+  },
+  {
+    "name": "First Radiation Constant",
+    "group": "PhysicoChemical",
+    "value": 3.74177153e-16,
+    "symbol": "c₁",
+    "unit": "W·m²",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0e00"
+  },
+  {
+    "name": "First Radiation Constant Spectral Radiance",
+    "group": "PhysicoChemical",
+    "value": 1.191042869e-16,
+    "symbol": "c₁L",
+    "unit": "W·m²·sr⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0e22"
+  },
+  {
+    "name": "Gas Constant",
+    "group": "PhysicoChemical",
+    "value": 8.3144621,
+    "symbol": "R",
+    "unit": "J·K⁻¹·mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0e44"
+  },
+  {
+    "name": "Loschmidt Constant",
+    "group": "PhysicoChemical",
+    "value": 2.6867805e+25,
+    "symbol": "n₀",
+    "unit": "m⁻³",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0e66"
+  },
+  {
+    "name": "Molar Volume Of An Ideal Gas",
+    "group": "PhysicoChemical",
+    "value": 0.022413968,
+    "symbol": "Vm",
+    "unit": "m³·mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0e88"
+  },
+  {
+    "name": "Molar Volume Of An Ideal Gas Iupac",
+    "group": "PhysicoChemical",
+    "value": 0.022710953,
+    "symbol": "Vm",
+    "unit": "m³·mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0eaa"
+  },
+  {
+    "name": "Molar Volume Of An Ideal Gas Nist",
+    "group": "PhysicoChemical",
+    "value": 0.024055115,
+    "symbol": "Vm",
+    "unit": "m³·mol⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0ecc"
+  },
+  {
+    "name": "Second Radiation Constant",
+    "group": "PhysicoChemical",
+    "value": 0.01438777,
+    "symbol": "c₂",
+    "unit": "m·K",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0eee"
+  },
+  {
+    "name": "Stefan Boltzmann Constant",
+    "group": "PhysicoChemical",
+    "value": 5.670373e-8,
+    "symbol": "σ",
+    "unit": "W·m⁻²·K⁻⁴",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0f10"
+  },
+  {
+    "name": "Wien Displacement Law Constant",
+    "group": "PhysicoChemical",
+    "value": 0.0028977721,
+    "symbol": "b",
+    "unit": "m·K",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0f32"
+  },
+  {
+    "name": "Newtonian Constant Of Gravitation",
+    "group": "Universal",
+    "value": 6.67384e-11,
+    "symbol": "G",
+    "unit": "m³·kg⁻¹·s⁻²",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0f54"
+  },
+  {
+    "name": "Planck Constant",
+    "group": "Universal",
+    "value": 6.62606957e-34,
+    "symbol": "h",
+    "unit": "J·s",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0f76"
+  },
+  {
+    "name": "Reduced Planck Constant",
+    "group": "Universal",
+    "value": 1.054571726e-34,
+    "symbol": "ħ",
+    "unit": "J·s",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0f98"
+  },
+  {
+    "name": "Speed Of Light In AVacuum",
+    "group": "Universal",
+    "value": 299792458,
+    "symbol": "c",
+    "unit": "m·s⁻¹",
+    "source": "Calculator2.dll Constants::.cctor RVA 0x73cd0 / IL_0fba"
+  }
+]

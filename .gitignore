@@ -1,0 +1,60 @@
+# Rust build output and intermediate binaries
+target/
+*.pdb
+*.ilk
+*.exp
+*.obj
+*.rlib
+*.rmeta
+*.exe
+*.dll
+# Keep the explicitly distributed, verified portable executable.
+!/app/Calcolatrice.exe
+
+# Personal calculator history, memory, preferences, and cached rates
+calcolatrice-dati.json
+calcolatrice-dati.tmp
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.aws/
+.codex/
+.agents/
+
+# Editor, operating system, and temporary files
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.log
+__pycache__/
+*.py[cod]
+
+# Local analysis workspace and tool session data
+/investigation.cany/
+/capture/
+/inbox/
+/pinned/
+/craft.json
+/feed.json
+/usage.json
+
+# Superseded captures and the original reference containing personal history
+/app/shots/
+/checks/round-*/
+/reference/picture-1.png
+
+# Keep Cargo.lock, source assets, language catalogs, and retained check reports.

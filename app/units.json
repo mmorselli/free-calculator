@@ -1,0 +1,3402 @@
+[
+  {
+    "id": 34,
+    "group": "Acceleration",
+    "name": "Centimetre Per Second Squared",
+    "symbol": "cm·s⁻²",
+    "factor": 0.01,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_015b"
+  },
+  {
+    "id": 92,
+    "group": "Acceleration",
+    "name": "Foot Per Second Squared",
+    "symbol": "ft·s⁻²",
+    "factor": 0.3048,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0183"
+  },
+  {
+    "id": 100,
+    "group": "Acceleration",
+    "name": "Gal",
+    "symbol": "gal",
+    "factor": 0.01,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_01ab"
+  },
+  {
+    "id": 137,
+    "group": "Acceleration",
+    "name": "Inch Per Second Squared",
+    "symbol": "in·s⁻²",
+    "factor": 0.0254,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_01d9"
+  },
+  {
+    "id": 160,
+    "group": "Acceleration",
+    "name": "Kilometre Per Second Squared",
+    "symbol": "km·s⁻²",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0207"
+  },
+  {
+    "id": 168,
+    "group": "Acceleration",
+    "name": "Knot Per Second",
+    "symbol": "kn·s⁻¹",
+    "factor": 0.5144444444444444,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0235"
+  },
+  {
+    "id": 190,
+    "group": "Acceleration",
+    "name": "Metre Per Second Squared",
+    "symbol": "m·s⁻²",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0263"
+  },
+  {
+    "id": 199,
+    "group": "Acceleration",
+    "name": "Mile Per Hour Per Second",
+    "symbol": "mph·s⁻¹",
+    "factor": 0.44704,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0291"
+  },
+  {
+    "id": 300,
+    "group": "Acceleration",
+    "name": "Standard Gravity",
+    "symbol": "g",
+    "factor": 9.80665,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_02bf"
+  },
+  {
+    "id": 14,
+    "group": "Angle",
+    "name": "Binary Degree",
+    "symbol": "",
+    "factor": 1.40625,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_02e7"
+  },
+  {
+    "id": 37,
+    "group": "Angle",
+    "name": "Centiturn",
+    "symbol": "",
+    "factor": 3.6,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_030f"
+  },
+  {
+    "id": 62,
+    "group": "Angle",
+    "name": "Degree",
+    "symbol": "°",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0337"
+  },
+  {
+    "id": 64,
+    "group": "Angle",
+    "name": "Diameter Part",
+    "symbol": "",
+    "factor": 0.954929658551372,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_035f"
+  },
+  {
+    "id": 115,
+    "group": "Angle",
+    "name": "Gradian",
+    "symbol": "grad",
+    "factor": 0.9,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0387"
+  },
+  {
+    "id": 129,
+    "group": "Angle",
+    "name": "Hour Angle",
+    "symbol": "",
+    "factor": 15,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_03b5"
+  },
+  {
+    "id": 194,
+    "group": "Angle",
+    "name": "Mil Angular",
+    "symbol": "",
+    "factor": 0.05625,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_03e3"
+  },
+  {
+    "id": 208,
+    "group": "Angle",
+    "name": "Milliturn",
+    "symbol": "",
+    "factor": 0.36,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0411"
+  },
+  {
+    "id": 213,
+    "group": "Angle",
+    "name": "Minute Of Arc",
+    "symbol": "'",
+    "factor": 0.016666666666666666,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_043f"
+  },
+  {
+    "id": 214,
+    "group": "Angle",
+    "name": "Minute Of Time",
+    "symbol": "",
+    "factor": 0.25,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_046d"
+  },
+  {
+    "id": 223,
+    "group": "Angle",
+    "name": "Octant",
+    "symbol": "",
+    "factor": 45,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_049b"
+  },
+  {
+    "id": 247,
+    "group": "Angle",
+    "name": "Point Angle",
+    "symbol": "",
+    "factor": 11.25,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_04c9"
+  },
+  {
+    "id": 264,
+    "group": "Angle",
+    "name": "Quadrant",
+    "symbol": "",
+    "factor": 90,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_04f7"
+  },
+  {
+    "id": 267,
+    "group": "Angle",
+    "name": "Quarter Point",
+    "symbol": "",
+    "factor": 2.8125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0525"
+  },
+  {
+    "id": 269,
+    "group": "Angle",
+    "name": "Radian",
+    "symbol": "rad",
+    "factor": 57.29577951308232,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0553"
+  },
+  {
+    "id": 278,
+    "group": "Angle",
+    "name": "Second Of Arc",
+    "symbol": "\"",
+    "factor": 0.0002777777777777778,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0581"
+  },
+  {
+    "id": 279,
+    "group": "Angle",
+    "name": "Second Of Time",
+    "symbol": "",
+    "factor": 0.004166666666666667,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_05af"
+  },
+  {
+    "id": 280,
+    "group": "Angle",
+    "name": "Sextant",
+    "symbol": "",
+    "factor": 60,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_05dd"
+  },
+  {
+    "id": 281,
+    "group": "Angle",
+    "name": "Sign",
+    "symbol": "",
+    "factor": 30,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_060b"
+  },
+  {
+    "id": 326,
+    "group": "Angle",
+    "name": "Turn",
+    "symbol": "",
+    "factor": 360,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0639"
+  },
+  {
+    "id": 0,
+    "group": "Area",
+    "name": "Acre",
+    "symbol": "acre",
+    "factor": 4046.8564224,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_065f"
+  },
+  {
+    "id": 3,
+    "group": "Area",
+    "name": "Are",
+    "symbol": "a",
+    "factor": 100,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0685"
+  },
+  {
+    "id": 10,
+    "group": "Area",
+    "name": "Barn",
+    "symbol": "b",
+    "factor": 1e-28,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_06ad"
+  },
+  {
+    "id": 120,
+    "group": "Area",
+    "name": "Hectare",
+    "symbol": "ha",
+    "factor": 10000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_06d5"
+  },
+  {
+    "id": 286,
+    "group": "Area",
+    "name": "Square Centimetre",
+    "symbol": "cm²",
+    "factor": 0.0001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0703"
+  },
+  {
+    "id": 287,
+    "group": "Area",
+    "name": "Square Chain",
+    "symbol": "sq ch",
+    "factor": 404.68564224,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0731"
+  },
+  {
+    "id": 288,
+    "group": "Area",
+    "name": "Square Foot",
+    "symbol": "sq ft",
+    "factor": 0.09290304,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_075f"
+  },
+  {
+    "id": 290,
+    "group": "Area",
+    "name": "Square Inch",
+    "symbol": "sq in",
+    "factor": 0.00064516,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_078d"
+  },
+  {
+    "id": 291,
+    "group": "Area",
+    "name": "Square Kilometre",
+    "symbol": "km²",
+    "factor": 1000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_07bb"
+  },
+  {
+    "id": 292,
+    "group": "Area",
+    "name": "Square Link",
+    "symbol": "sq lnk",
+    "factor": 0.040468564224,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_07e9"
+  },
+  {
+    "id": 293,
+    "group": "Area",
+    "name": "Square Metre",
+    "symbol": "m²",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0817"
+  },
+  {
+    "id": 295,
+    "group": "Area",
+    "name": "Square Mil",
+    "symbol": "sq mil",
+    "factor": 6.4516e-10,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0845"
+  },
+  {
+    "id": 296,
+    "group": "Area",
+    "name": "Square Mile",
+    "symbol": "sq mi",
+    "factor": 2589988.110336,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0873"
+  },
+  {
+    "id": 297,
+    "group": "Area",
+    "name": "Square Millimetre",
+    "symbol": "mm²",
+    "factor": 0.000001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_08a1"
+  },
+  {
+    "id": 298,
+    "group": "Area",
+    "name": "Square Rod",
+    "symbol": "sq rd",
+    "factor": 25.29285264,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_08cf"
+  },
+  {
+    "id": 299,
+    "group": "Area",
+    "name": "Square Yard",
+    "symbol": "sq yd",
+    "factor": 0.83612736,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_08fd"
+  },
+  {
+    "id": 21,
+    "group": "Data",
+    "name": "Byte",
+    "symbol": "B",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0925"
+  },
+  {
+    "id": 147,
+    "group": "Data",
+    "name": "Kilobyte",
+    "symbol": "kB",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0953"
+  },
+  {
+    "id": 182,
+    "group": "Data",
+    "name": "Megabyte",
+    "symbol": "MB",
+    "factor": 1000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0981"
+  },
+  {
+    "id": 110,
+    "group": "Data",
+    "name": "Gigabyte",
+    "symbol": "GB",
+    "factor": 1000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_09a9"
+  },
+  {
+    "id": 315,
+    "group": "Data",
+    "name": "Terabyte",
+    "symbol": "TB",
+    "factor": 1000000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_09d7"
+  },
+  {
+    "id": 238,
+    "group": "Data",
+    "name": "Petabyte",
+    "symbol": "PB",
+    "factor": 1000000000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0a05"
+  },
+  {
+    "id": 76,
+    "group": "Data",
+    "name": "Exabyte",
+    "symbol": "EB",
+    "factor": 1000000000000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0a2d"
+  },
+  {
+    "id": 339,
+    "group": "Data",
+    "name": "Zettabyte",
+    "symbol": "ZB",
+    "factor": 1e+21,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0a5b"
+  },
+  {
+    "id": 335,
+    "group": "Data",
+    "name": "Yottabyte",
+    "symbol": "YB",
+    "factor": 1e+24,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0a89"
+  },
+  {
+    "id": 145,
+    "group": "Data",
+    "name": "Kibibyte",
+    "symbol": "KiB",
+    "factor": 1024,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0ac5"
+  },
+  {
+    "id": 180,
+    "group": "Data",
+    "name": "Mebibyte",
+    "symbol": "MiB",
+    "factor": 1048576,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0b01"
+  },
+  {
+    "id": 108,
+    "group": "Data",
+    "name": "Gibibyte",
+    "symbol": "GiB",
+    "factor": 1073741824,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0b37"
+  },
+  {
+    "id": 313,
+    "group": "Data",
+    "name": "Tebibyte",
+    "symbol": "TiB",
+    "factor": 1099511627776,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0b73"
+  },
+  {
+    "id": 233,
+    "group": "Data",
+    "name": "Pebibyte",
+    "symbol": "PiB",
+    "factor": 1125899906842624,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0baf"
+  },
+  {
+    "id": 78,
+    "group": "Data",
+    "name": "Exbibyte",
+    "symbol": "EiB",
+    "factor": 1152921504606847000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0be5"
+  },
+  {
+    "id": 337,
+    "group": "Data",
+    "name": "Zebibyte",
+    "symbol": "ZiB",
+    "factor": 1.1805916207174113e+21,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0c21"
+  },
+  {
+    "id": 333,
+    "group": "Data",
+    "name": "Yobibyte",
+    "symbol": "YiB",
+    "factor": 1.2089258196146292e+24,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0c5d"
+  },
+  {
+    "id": 15,
+    "group": "Data",
+    "name": "Bit",
+    "symbol": "b",
+    "factor": 0.125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0c85"
+  },
+  {
+    "id": 146,
+    "group": "Data",
+    "name": "Kilobit",
+    "symbol": "kb",
+    "factor": 125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0cb3"
+  },
+  {
+    "id": 181,
+    "group": "Data",
+    "name": "Megabit",
+    "symbol": "Mb",
+    "factor": 125000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0ce1"
+  },
+  {
+    "id": 109,
+    "group": "Data",
+    "name": "Gigabit",
+    "symbol": "Gb",
+    "factor": 125000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0d09"
+  },
+  {
+    "id": 314,
+    "group": "Data",
+    "name": "Terabit",
+    "symbol": "Tb",
+    "factor": 125000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0d37"
+  },
+  {
+    "id": 237,
+    "group": "Data",
+    "name": "Petabit",
+    "symbol": "Pb",
+    "factor": 125000000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0d65"
+  },
+  {
+    "id": 75,
+    "group": "Data",
+    "name": "Exabit",
+    "symbol": "Eb",
+    "factor": 125000000000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0d8d"
+  },
+  {
+    "id": 338,
+    "group": "Data",
+    "name": "Zettabit",
+    "symbol": "Zb",
+    "factor": 125000000000000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0dbb"
+  },
+  {
+    "id": 334,
+    "group": "Data",
+    "name": "Yottabit",
+    "symbol": "Yb",
+    "factor": 1.25e+23,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0de9"
+  },
+  {
+    "id": 144,
+    "group": "Data",
+    "name": "Kibibit",
+    "symbol": "Kib",
+    "factor": 128,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0e2f"
+  },
+  {
+    "id": 179,
+    "group": "Data",
+    "name": "Mebibit",
+    "symbol": "Mib",
+    "factor": 131072,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0e75"
+  },
+  {
+    "id": 107,
+    "group": "Data",
+    "name": "Gibibit",
+    "symbol": "Gib",
+    "factor": 134217728,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0eb5"
+  },
+  {
+    "id": 312,
+    "group": "Data",
+    "name": "Tebibit",
+    "symbol": "Tib",
+    "factor": 137438953472,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0efb"
+  },
+  {
+    "id": 232,
+    "group": "Data",
+    "name": "Pebibit",
+    "symbol": "Pib",
+    "factor": 140737488355328,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0f41"
+  },
+  {
+    "id": 77,
+    "group": "Data",
+    "name": "Exbibit",
+    "symbol": "Eib",
+    "factor": 144115188075855870,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0f81"
+  },
+  {
+    "id": 336,
+    "group": "Data",
+    "name": "Zebibit",
+    "symbol": "Zib",
+    "factor": 147573952589676410000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_0fc7"
+  },
+  {
+    "id": 332,
+    "group": "Data",
+    "name": "Yobibit",
+    "symbol": "Yib",
+    "factor": 1.5111572745182865e+23,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_100d"
+  },
+  {
+    "id": 323,
+    "group": "Data",
+    "name": "Trit",
+    "symbol": "trit",
+    "factor": 0.19812031259014454,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1053"
+  },
+  {
+    "id": 8,
+    "group": "Data",
+    "name": "Ban",
+    "symbol": "ban",
+    "factor": 0.41524101186092033,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1091"
+  },
+  {
+    "id": 217,
+    "group": "Data",
+    "name": "Nat",
+    "symbol": "nat",
+    "factor": 0.18033688011112042,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_10d7"
+  },
+  {
+    "id": 222,
+    "group": "Data",
+    "name": "Nibble",
+    "symbol": "nib",
+    "factor": 0.5,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1105"
+  },
+  {
+    "id": 329,
+    "group": "Data",
+    "name": "Word",
+    "symbol": "w",
+    "factor": 2,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1133"
+  },
+  {
+    "id": 152,
+    "group": "Density",
+    "name": "Kilogram Per Cubic Metre",
+    "symbol": "kg·m⁻³",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1161"
+  },
+  {
+    "id": 118,
+    "group": "Density",
+    "name": "Gram Per Millilitre",
+    "symbol": "g·mL⁻¹",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1189"
+  },
+  {
+    "id": 153,
+    "group": "Density",
+    "name": "Kilogram Per Litre",
+    "symbol": "kg·L⁻¹",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_11b7"
+  },
+  {
+    "id": 225,
+    "group": "Density",
+    "name": "Ounce Per Cubic Foot",
+    "symbol": "oz·ft⁻³",
+    "factor": 1.001153961,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_11e5"
+  },
+  {
+    "id": 226,
+    "group": "Density",
+    "name": "Ounce Per Cubic Inch",
+    "symbol": "oz·in⁻³",
+    "factor": 1729.994044,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1213"
+  },
+  {
+    "id": 227,
+    "group": "Density",
+    "name": "Ounce Per Gallon UK",
+    "symbol": "oz·gal⁻¹",
+    "factor": 6.236023291,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1241"
+  },
+  {
+    "id": 228,
+    "group": "Density",
+    "name": "Ounce Per Gallon US",
+    "symbol": "oz·gal⁻¹",
+    "factor": 7.489151707,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_126f"
+  },
+  {
+    "id": 255,
+    "group": "Density",
+    "name": "Pound Per Cubic Foot",
+    "symbol": "lb·ft⁻³",
+    "factor": 16.01846337,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_129d"
+  },
+  {
+    "id": 256,
+    "group": "Density",
+    "name": "Pound Per Cubic Inch",
+    "symbol": "lb·in⁻³",
+    "factor": 27679.90471,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_12cb"
+  },
+  {
+    "id": 260,
+    "group": "Density",
+    "name": "Pound Per Gallon UK",
+    "symbol": "lb·gal⁻¹",
+    "factor": 99.77637266,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_12f9"
+  },
+  {
+    "id": 261,
+    "group": "Density",
+    "name": "Pound Per Gallon US",
+    "symbol": "lb·gal⁻¹",
+    "factor": 119.8264273,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1327"
+  },
+  {
+    "id": 283,
+    "group": "Density",
+    "name": "Slug Per Cubic Foot",
+    "symbol": "slug·ft⁻³",
+    "factor": 515.3788184,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1355"
+  },
+  {
+    "id": 72,
+    "group": "ElectricCharge",
+    "name": "Elementary Charge",
+    "symbol": "e",
+    "factor": 1.602176565e-19,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_137d"
+  },
+  {
+    "id": 40,
+    "group": "ElectricCharge",
+    "name": "Coulomb",
+    "symbol": "C",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_13a5"
+  },
+  {
+    "id": 80,
+    "group": "ElectricCharge",
+    "name": "Faraday",
+    "symbol": "F",
+    "factor": 96485.3383,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_13cd"
+  },
+  {
+    "id": 243,
+    "group": "ElectricCharge",
+    "name": "Planck Charge",
+    "symbol": "qᵨ",
+    "factor": 1.875545956e-18,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_13fb"
+  },
+  {
+    "id": 41,
+    "group": "ElectricDipole",
+    "name": "Coulomb Metre",
+    "symbol": "C·m",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1423"
+  },
+  {
+    "id": 59,
+    "group": "ElectricDipole",
+    "name": "Debye",
+    "symbol": "D",
+    "factor": 3.33564095e-30,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_144b"
+  },
+  {
+    "id": 17,
+    "group": "Energy",
+    "name": "British Thermal Unit",
+    "symbol": "Btu",
+    "factor": 1055.05585262,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1473"
+  },
+  {
+    "id": 22,
+    "group": "Energy",
+    "name": "Calorie",
+    "symbol": "cal",
+    "factor": 4.1868,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_149b"
+  },
+  {
+    "id": 70,
+    "group": "Energy",
+    "name": "Electron Volt",
+    "symbol": "eV",
+    "factor": 1.60217653e-19,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_14c3"
+  },
+  {
+    "id": 73,
+    "group": "Energy",
+    "name": "Erg",
+    "symbol": "erg",
+    "factor": 1e-7,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_14eb"
+  },
+  {
+    "id": 93,
+    "group": "Energy",
+    "name": "Foot Pound",
+    "symbol": "ft·lb",
+    "factor": 1.3558179483314,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1513"
+  },
+  {
+    "id": 127,
+    "group": "Energy",
+    "name": "Horsepower Hour Imperial",
+    "symbol": "hp·h",
+    "factor": 2684519.537696173,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_153b"
+  },
+  {
+    "id": 128,
+    "group": "Energy",
+    "name": "Horsepower Hour Metric",
+    "symbol": "hp·h",
+    "factor": 2647795.5,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1569"
+  },
+  {
+    "id": 138,
+    "group": "Energy",
+    "name": "Inch Pound",
+    "symbol": "in·lb",
+    "factor": 0.1129848290276167,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1597"
+  },
+  {
+    "id": 142,
+    "group": "Energy",
+    "name": "Joule",
+    "symbol": "J",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_15c5"
+  },
+  {
+    "id": 148,
+    "group": "Energy",
+    "name": "Kilocalorie",
+    "symbol": "kcal",
+    "factor": 4186.8,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_15f3"
+  },
+  {
+    "id": 155,
+    "group": "Energy",
+    "name": "Kilojoule",
+    "symbol": "kJ",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1621"
+  },
+  {
+    "id": 163,
+    "group": "Energy",
+    "name": "Kilowatt Hour",
+    "symbol": "kWh",
+    "factor": 3600000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_164f"
+  },
+  {
+    "id": 275,
+    "group": "Energy",
+    "name": "Rydberg",
+    "symbol": "Ry",
+    "factor": 2.17987217036804e-18,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_167d"
+  },
+  {
+    "id": 321,
+    "group": "Energy",
+    "name": "Ton Of Tnt",
+    "symbol": "tTNT",
+    "factor": 4184000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_16ab"
+  },
+  {
+    "id": 94,
+    "group": "Energy",
+    "name": "Foot Poundal Energy",
+    "symbol": "ft·pdl",
+    "factor": 0.0421401100938048,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_16d3"
+  },
+  {
+    "id": 49,
+    "group": "Flow",
+    "name": "Cubic Metre Per Minute",
+    "symbol": "m³·min⁻¹",
+    "factor": 0.016666666666666666,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_16fb"
+  },
+  {
+    "id": 50,
+    "group": "Flow",
+    "name": "Cubic Metre Per Second",
+    "symbol": "m³·s⁻¹",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1723"
+  },
+  {
+    "id": 43,
+    "group": "Flow",
+    "name": "Cubic Foot Per Minute",
+    "symbol": "ft³·min⁻¹",
+    "factor": 0.0004719474432,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_174b"
+  },
+  {
+    "id": 44,
+    "group": "Flow",
+    "name": "Cubic Foot Per Second",
+    "symbol": "ft³·s⁻¹",
+    "factor": 0.028316846592,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1773"
+  },
+  {
+    "id": 46,
+    "group": "Flow",
+    "name": "Cubic Inch Per Minute",
+    "symbol": "in³·min⁻¹",
+    "factor": 2.7311773333333333e-7,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_179b"
+  },
+  {
+    "id": 47,
+    "group": "Flow",
+    "name": "Cubic Inch Per Second",
+    "symbol": "in³·s⁻¹",
+    "factor": 0.000016387064,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_17c3"
+  },
+  {
+    "id": 103,
+    "group": "Flow",
+    "name": "Gallon Per Minute UK",
+    "symbol": "gal·min⁻¹",
+    "factor": 0.000052533577845453,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_17eb"
+  },
+  {
+    "id": 104,
+    "group": "Flow",
+    "name": "Gallon Per Minute US",
+    "symbol": "gal·min⁻¹",
+    "factor": 0.0000630901964,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1813"
+  },
+  {
+    "id": 105,
+    "group": "Flow",
+    "name": "Gallon Per Second UK",
+    "symbol": "gal·s⁻¹",
+    "factor": 0.00315201467072718,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_183b"
+  },
+  {
+    "id": 106,
+    "group": "Flow",
+    "name": "Gallon Per Second US",
+    "symbol": "gal·s⁻¹",
+    "factor": 0.003785411784,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1863"
+  },
+  {
+    "id": 174,
+    "group": "Flow",
+    "name": "Litre Per Minute",
+    "symbol": "L·min⁻¹",
+    "factor": 0.000016666666666666667,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1891"
+  },
+  {
+    "id": 175,
+    "group": "Flow",
+    "name": "Litre Per Second",
+    "symbol": "L·s⁻¹",
+    "factor": 0.001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_18bf"
+  },
+  {
+    "id": 67,
+    "group": "Force",
+    "name": "Dyne",
+    "symbol": "dyn",
+    "factor": 0.00001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_18e8"
+  },
+  {
+    "id": 150,
+    "group": "Force",
+    "name": "Kilogram Force",
+    "symbol": "kgf",
+    "factor": 9.80665,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1917"
+  },
+  {
+    "id": 165,
+    "group": "Force",
+    "name": "Kip Force",
+    "symbol": "kipf",
+    "factor": 4448.2216152605,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1946"
+  },
+  {
+    "id": 202,
+    "group": "Force",
+    "name": "Milligrave Force",
+    "symbol": "mGf",
+    "factor": 0.00980665,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1975"
+  },
+  {
+    "id": 220,
+    "group": "Force",
+    "name": "Newton",
+    "symbol": "N",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_19a4"
+  },
+  {
+    "id": 252,
+    "group": "Force",
+    "name": "Pound Force",
+    "symbol": "lbf",
+    "factor": 4.4482216152605,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_19d3"
+  },
+  {
+    "id": 319,
+    "group": "Force",
+    "name": "Ton Force",
+    "symbol": "tnf",
+    "factor": 8896.443230521,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1a02"
+  },
+  {
+    "id": 251,
+    "group": "Force",
+    "name": "Poundal",
+    "symbol": "pdl",
+    "factor": 0.138254954376,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1a31"
+  },
+  {
+    "id": 122,
+    "group": "Frequency",
+    "name": "Hertz",
+    "symbol": "Hz",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1a5a"
+  },
+  {
+    "id": 154,
+    "group": "Frequency",
+    "name": "Kilohertz",
+    "symbol": "kHz",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1a89"
+  },
+  {
+    "id": 183,
+    "group": "Frequency",
+    "name": "Megahertz",
+    "symbol": "MHz",
+    "factor": 1000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1ab8"
+  },
+  {
+    "id": 111,
+    "group": "Frequency",
+    "name": "Gigahertz",
+    "symbol": "GHz",
+    "factor": 1000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1ae1"
+  },
+  {
+    "id": 316,
+    "group": "Frequency",
+    "name": "Terahertz",
+    "symbol": "THz",
+    "factor": 1000000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1b10"
+  },
+  {
+    "id": 272,
+    "group": "Frequency",
+    "name": "Revolution Per Minute",
+    "symbol": "rpm",
+    "factor": 0.016666666666666666,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1b3f"
+  },
+  {
+    "id": 270,
+    "group": "Frequency",
+    "name": "Radian Per Second",
+    "symbol": "rad·s⁻¹",
+    "factor": 0.15915494309189535,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1b6e"
+  },
+  {
+    "id": 158,
+    "group": "Fuel",
+    "name": "Kilometre Per Litre",
+    "symbol": "km·L⁻¹",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1b9d"
+  },
+  {
+    "id": 159,
+    "group": "Fuel",
+    "name": "Litre Per100Kilometres",
+    "symbol": "L·100 km⁻¹",
+    "factor": 100,
+    "offset": 0,
+    "reciprocal": true,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1bcc"
+  },
+  {
+    "id": 200,
+    "group": "Fuel",
+    "name": "Mile Per Litre",
+    "symbol": "mi·L⁻¹",
+    "factor": 1.609344,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1bfb"
+  },
+  {
+    "id": 196,
+    "group": "Fuel",
+    "name": "Mile Per Gallon UK",
+    "symbol": "mpg",
+    "factor": 0.35400619,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1c2a"
+  },
+  {
+    "id": 197,
+    "group": "Fuel",
+    "name": "Mile Per Gallon US",
+    "symbol": "mpg",
+    "factor": 0.4251437075,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1c59"
+  },
+  {
+    "id": 177,
+    "group": "Illuminance",
+    "name": "Lux",
+    "symbol": "lx",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1c88"
+  },
+  {
+    "id": 89,
+    "group": "Illuminance",
+    "name": "Footcandle",
+    "symbol": "fc",
+    "factor": 10.763910417,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1cb1"
+  },
+  {
+    "id": 176,
+    "group": "Illuminance",
+    "name": "Lumen Per Square Inch",
+    "symbol": "lm·in⁻²",
+    "factor": 1550.003100048,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1ce0"
+  },
+  {
+    "id": 239,
+    "group": "Illuminance",
+    "name": "Phot",
+    "symbol": "ph",
+    "factor": 10000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1d0f"
+  },
+  {
+    "id": 2,
+    "group": "Length",
+    "name": "Angstrom",
+    "symbol": "Å",
+    "factor": 1e-10,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1d36"
+  },
+  {
+    "id": 4,
+    "group": "Length",
+    "name": "Astronomical Unit",
+    "symbol": "AU",
+    "factor": 149597870700,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1d5d"
+  },
+  {
+    "id": 16,
+    "group": "Length",
+    "name": "Bohr Radius",
+    "symbol": "a₀",
+    "factor": 5.2917721092e-11,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1d86"
+  },
+  {
+    "id": 30,
+    "group": "Length",
+    "name": "Centimetre",
+    "symbol": "cm",
+    "factor": 0.01,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1daf"
+  },
+  {
+    "id": 39,
+    "group": "Length",
+    "name": "Chain",
+    "symbol": "ch",
+    "factor": 20.11684,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1dd8"
+  },
+  {
+    "id": 68,
+    "group": "Length",
+    "name": "Earth Radius",
+    "symbol": "Rₑ",
+    "factor": 6371009,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1e01"
+  },
+  {
+    "id": 81,
+    "group": "Length",
+    "name": "Fathom",
+    "symbol": "ftm",
+    "factor": 1.8288,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1e2a"
+  },
+  {
+    "id": 82,
+    "group": "Length",
+    "name": "Fermi",
+    "symbol": "fm",
+    "factor": 1e-15,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1e53"
+  },
+  {
+    "id": 88,
+    "group": "Length",
+    "name": "Foot",
+    "symbol": "'",
+    "factor": 0.3048,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1e7c"
+  },
+  {
+    "id": 99,
+    "group": "Length",
+    "name": "Furlong",
+    "symbol": "fur",
+    "factor": 201.168,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1ea5"
+  },
+  {
+    "id": 119,
+    "group": "Length",
+    "name": "Hand",
+    "symbol": "h",
+    "factor": 0.1016,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1ece"
+  },
+  {
+    "id": 133,
+    "group": "Length",
+    "name": "Inch",
+    "symbol": "\"",
+    "factor": 0.0254,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1efd"
+  },
+  {
+    "id": 156,
+    "group": "Length",
+    "name": "Kilometre",
+    "symbol": "km",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1f2c"
+  },
+  {
+    "id": 170,
+    "group": "Length",
+    "name": "Length",
+    "symbol": "len",
+    "factor": 2.4384,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1f5b"
+  },
+  {
+    "id": 171,
+    "group": "Length",
+    "name": "Light Year",
+    "symbol": "ly",
+    "factor": 9460730472580800,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1f8a"
+  },
+  {
+    "id": 172,
+    "group": "Length",
+    "name": "Link",
+    "symbol": "lnk",
+    "factor": 0.201168,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1fb9"
+  },
+  {
+    "id": 185,
+    "group": "Length",
+    "name": "Metre",
+    "symbol": "m",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_1fe8"
+  },
+  {
+    "id": 191,
+    "group": "Length",
+    "name": "Micron",
+    "symbol": "µm",
+    "factor": 0.000001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2017"
+  },
+  {
+    "id": 193,
+    "group": "Length",
+    "name": "Mil",
+    "symbol": "mil",
+    "factor": 0.0000254,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2046"
+  },
+  {
+    "id": 195,
+    "group": "Length",
+    "name": "Mile",
+    "symbol": "mi",
+    "factor": 1609.344,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2075"
+  },
+  {
+    "id": 204,
+    "group": "Length",
+    "name": "Millimetre",
+    "symbol": "mm",
+    "factor": 0.001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_20a4"
+  },
+  {
+    "id": 216,
+    "group": "Length",
+    "name": "Nanometre",
+    "symbol": "nm",
+    "factor": 1e-9,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_20d3"
+  },
+  {
+    "id": 218,
+    "group": "Length",
+    "name": "Nautical League",
+    "symbol": "nl",
+    "factor": 5556,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2102"
+  },
+  {
+    "id": 219,
+    "group": "Length",
+    "name": "Nautical Mile",
+    "symbol": "NM",
+    "factor": 1852,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2131"
+  },
+  {
+    "id": 229,
+    "group": "Length",
+    "name": "Parsec",
+    "symbol": "pc",
+    "factor": 30856802500000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2160"
+  },
+  {
+    "id": 240,
+    "group": "Length",
+    "name": "Pica",
+    "symbol": "P",
+    "factor": 0.004233333333333333,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_218f"
+  },
+  {
+    "id": 244,
+    "group": "Length",
+    "name": "Planck Length",
+    "symbol": "lᵨ",
+    "factor": 1.616199e-35,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_21be"
+  },
+  {
+    "id": 248,
+    "group": "Length",
+    "name": "Point Length",
+    "symbol": "pt",
+    "factor": 0.00035277777777777776,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_21ed"
+  },
+  {
+    "id": 273,
+    "group": "Length",
+    "name": "Rod",
+    "symbol": "rd",
+    "factor": 5.0292,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_221c"
+  },
+  {
+    "id": 284,
+    "group": "Length",
+    "name": "Span",
+    "symbol": "span",
+    "factor": 0.2286,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_224b"
+  },
+  {
+    "id": 330,
+    "group": "Length",
+    "name": "Yard",
+    "symbol": "yd",
+    "factor": 0.9144,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_227a"
+  },
+  {
+    "id": 24,
+    "group": "Luminance",
+    "name": "Candela Per Square Foot",
+    "symbol": "cd·ft⁻²",
+    "factor": 10.763910417,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_22a3"
+  },
+  {
+    "id": 25,
+    "group": "Luminance",
+    "name": "Candela Per Square Inch",
+    "symbol": "cd·in⁻²",
+    "factor": 1550.0031,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_22cc"
+  },
+  {
+    "id": 26,
+    "group": "Luminance",
+    "name": "Candela Per Square Metre",
+    "symbol": "cd·m⁻²",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_22f5"
+  },
+  {
+    "id": 90,
+    "group": "Luminance",
+    "name": "Footlambert",
+    "symbol": "fL",
+    "factor": 3.4262590996,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_231e"
+  },
+  {
+    "id": 169,
+    "group": "Luminance",
+    "name": "Lambert",
+    "symbol": "L",
+    "factor": 3183.0988618,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_234d"
+  },
+  {
+    "id": 301,
+    "group": "Luminance",
+    "name": "Stilb",
+    "symbol": "sb",
+    "factor": 10000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_237c"
+  },
+  {
+    "id": 6,
+    "group": "Mass",
+    "name": "Atomic Mass Unit",
+    "symbol": "u",
+    "factor": 1.660538921e-27,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_23a3"
+  },
+  {
+    "id": 27,
+    "group": "Mass",
+    "name": "Carat",
+    "symbol": "ct",
+    "factor": 0.0002,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_23cc"
+  },
+  {
+    "id": 29,
+    "group": "Mass",
+    "name": "Centigram",
+    "symbol": "cg",
+    "factor": 0.00001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_23f5"
+  },
+  {
+    "id": 61,
+    "group": "Mass",
+    "name": "Decigram",
+    "symbol": "dg",
+    "factor": 0.0001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_241e"
+  },
+  {
+    "id": 63,
+    "group": "Mass",
+    "name": "Dekagram",
+    "symbol": "dag",
+    "factor": 0.01,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2447"
+  },
+  {
+    "id": 69,
+    "group": "Mass",
+    "name": "Electron Mass",
+    "symbol": "mₑ",
+    "factor": 9.10938291e-31,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2470"
+  },
+  {
+    "id": 71,
+    "group": "Mass",
+    "name": "Electron Volt Mass",
+    "symbol": "eV",
+    "factor": 1.7826e-36,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2499"
+  },
+  {
+    "id": 116,
+    "group": "Mass",
+    "name": "Grain",
+    "symbol": "gr",
+    "factor": 0.00006479891,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_24c2"
+  },
+  {
+    "id": 117,
+    "group": "Mass",
+    "name": "Gram",
+    "symbol": "g",
+    "factor": 0.001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_24eb"
+  },
+  {
+    "id": 121,
+    "group": "Mass",
+    "name": "Hectogram",
+    "symbol": "hg",
+    "factor": 0.1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2514"
+  },
+  {
+    "id": 131,
+    "group": "Mass",
+    "name": "Hundredweight Long",
+    "symbol": "cwt",
+    "factor": 50.80234544,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2543"
+  },
+  {
+    "id": 132,
+    "group": "Mass",
+    "name": "Hundredweight Short",
+    "symbol": "cwt",
+    "factor": 45.359237,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2572"
+  },
+  {
+    "id": 149,
+    "group": "Mass",
+    "name": "Kilogram",
+    "symbol": "kg",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_25a1"
+  },
+  {
+    "id": 164,
+    "group": "Mass",
+    "name": "Kip",
+    "symbol": "kip",
+    "factor": 453.59237,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_25d0"
+  },
+  {
+    "id": 201,
+    "group": "Mass",
+    "name": "Milligram",
+    "symbol": "mg",
+    "factor": 0.000001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_25ff"
+  },
+  {
+    "id": 224,
+    "group": "Mass",
+    "name": "Ounce",
+    "symbol": "oz",
+    "factor": 0.028349523125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_262e"
+  },
+  {
+    "id": 235,
+    "group": "Mass",
+    "name": "Pennyweight",
+    "symbol": "pwt",
+    "factor": 0.00155517384,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_265d"
+  },
+  {
+    "id": 245,
+    "group": "Mass",
+    "name": "Planck Mass",
+    "symbol": "mᵨ",
+    "factor": 2.17651e-8,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_268c"
+  },
+  {
+    "id": 250,
+    "group": "Mass",
+    "name": "Pound",
+    "symbol": "lb",
+    "factor": 0.45359237,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_26bb"
+  },
+  {
+    "id": 268,
+    "group": "Mass",
+    "name": "Quintal",
+    "symbol": "q",
+    "factor": 100,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_26ea"
+  },
+  {
+    "id": 276,
+    "group": "Mass",
+    "name": "Scruple",
+    "symbol": "s",
+    "factor": 0.0012959782,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2719"
+  },
+  {
+    "id": 282,
+    "group": "Mass",
+    "name": "Slug",
+    "symbol": "slug",
+    "factor": 14.593903,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2748"
+  },
+  {
+    "id": 303,
+    "group": "Mass",
+    "name": "Stone",
+    "symbol": "st",
+    "factor": 6.35029318,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2777"
+  },
+  {
+    "id": 317,
+    "group": "Mass",
+    "name": "Ton Long",
+    "symbol": "t",
+    "factor": 1016.0469088,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_27a6"
+  },
+  {
+    "id": 318,
+    "group": "Mass",
+    "name": "Ton Short",
+    "symbol": "t",
+    "factor": 907.18474,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_27d5"
+  },
+  {
+    "id": 320,
+    "group": "Mass",
+    "name": "Tonne",
+    "symbol": "ton",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2804"
+  },
+  {
+    "id": 324,
+    "group": "Mass",
+    "name": "Troy Ounce",
+    "symbol": "oz t",
+    "factor": 0.0311034768,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2833"
+  },
+  {
+    "id": 325,
+    "group": "Mass",
+    "name": "Troy Pound",
+    "symbol": "lb t",
+    "factor": 0.3732417216,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2862"
+  },
+  {
+    "id": 18,
+    "group": "Power",
+    "name": "Btu Per Minute",
+    "symbol": "Btu·min⁻¹",
+    "factor": 17.58426666666667,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_288b"
+  },
+  {
+    "id": 23,
+    "group": "Power",
+    "name": "Calorie Per Second",
+    "symbol": "cal·s⁻¹",
+    "factor": 4.1868,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_28b4"
+  },
+  {
+    "id": 74,
+    "group": "Power",
+    "name": "Erg Per Second",
+    "symbol": "erg·s⁻¹",
+    "factor": 1e-7,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_28dd"
+  },
+  {
+    "id": 97,
+    "group": "Power",
+    "name": "Foot Pound Per Minute",
+    "symbol": "ft·lb·min⁻¹",
+    "factor": 0.0225969658055233,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2906"
+  },
+  {
+    "id": 125,
+    "group": "Power",
+    "name": "Horsepower Imperial",
+    "symbol": "hp",
+    "factor": 745.6998715822702,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_292f"
+  },
+  {
+    "id": 126,
+    "group": "Power",
+    "name": "Horsepower Metric",
+    "symbol": "hp",
+    "factor": 735.49875,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2958"
+  },
+  {
+    "id": 162,
+    "group": "Power",
+    "name": "Kilowatt",
+    "symbol": "kW",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2987"
+  },
+  {
+    "id": 327,
+    "group": "Power",
+    "name": "Watt",
+    "symbol": "W",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_29b6"
+  },
+  {
+    "id": 209,
+    "group": "Power",
+    "name": "Milliwatt",
+    "symbol": "mW",
+    "factor": 0.001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_29e5"
+  },
+  {
+    "id": 184,
+    "group": "Power",
+    "name": "Megawatt",
+    "symbol": "MW",
+    "factor": 1000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2a14"
+  },
+  {
+    "id": 112,
+    "group": "Power",
+    "name": "Gigawatt",
+    "symbol": "GW",
+    "factor": 1000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2a3d"
+  },
+  {
+    "id": 5,
+    "group": "Pressure",
+    "name": "Atmosphere",
+    "symbol": "atm",
+    "factor": 101325,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2a64"
+  },
+  {
+    "id": 9,
+    "group": "Pressure",
+    "name": "Bar",
+    "symbol": "bar",
+    "factor": 100000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2a8d"
+  },
+  {
+    "id": 134,
+    "group": "Pressure",
+    "name": "Inch Of Mercury",
+    "symbol": "inHg",
+    "factor": 3386.389,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2abc"
+  },
+  {
+    "id": 135,
+    "group": "Pressure",
+    "name": "Inch Of Water",
+    "symbol": "inH₂O",
+    "factor": 248.84,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2aeb"
+  },
+  {
+    "id": 161,
+    "group": "Pressure",
+    "name": "Kilo Pascal",
+    "symbol": "kPa",
+    "factor": 1000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2b1a"
+  },
+  {
+    "id": 166,
+    "group": "Pressure",
+    "name": "Kip Per Square Inch",
+    "symbol": "ksi",
+    "factor": 6894757,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2b49"
+  },
+  {
+    "id": 230,
+    "group": "Pressure",
+    "name": "Pascal",
+    "symbol": "Pa",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2b78"
+  },
+  {
+    "id": 262,
+    "group": "Pressure",
+    "name": "Pound Per Square Inch",
+    "symbol": "psi",
+    "factor": 6894.757,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2ba7"
+  },
+  {
+    "id": 322,
+    "group": "Pressure",
+    "name": "Torr",
+    "symbol": "Torr",
+    "factor": 133.32236842105263,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2bd6"
+  },
+  {
+    "id": 206,
+    "group": "Pressure",
+    "name": "Millimetre Of Water",
+    "symbol": "mmH₂O",
+    "factor": 9.80665,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2c05"
+  },
+  {
+    "id": 32,
+    "group": "Pressure",
+    "name": "Centimetre Of Water",
+    "symbol": "cmH₂O",
+    "factor": 98.0665,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2c2e"
+  },
+  {
+    "id": 188,
+    "group": "Pressure",
+    "name": "Metre Of Water",
+    "symbol": "mH₂O",
+    "factor": 9806.65,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2c5d"
+  },
+  {
+    "id": 205,
+    "group": "Pressure",
+    "name": "Millimetre Of Mercury",
+    "symbol": "mmHg",
+    "factor": 133.322387415,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2c8c"
+  },
+  {
+    "id": 31,
+    "group": "Pressure",
+    "name": "Centimetre Of Mercury",
+    "symbol": "cmHg",
+    "factor": 1333.2238741499998,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2cb5"
+  },
+  {
+    "id": 187,
+    "group": "Pressure",
+    "name": "Metre Of Mercury",
+    "symbol": "mHg",
+    "factor": 133322.387415,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2ce4"
+  },
+  {
+    "id": 151,
+    "group": "Pressure",
+    "name": "Kilogram Force Per Square Centimetre",
+    "symbol": "kgf·cm⁻²",
+    "factor": 98066.5,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2d13"
+  },
+  {
+    "id": 13,
+    "group": "Radiation",
+    "name": "Bequerel",
+    "symbol": "Bq",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2d3c"
+  },
+  {
+    "id": 57,
+    "group": "Radiation",
+    "name": "Curie",
+    "symbol": "Ci",
+    "factor": 37000000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2d65"
+  },
+  {
+    "id": 274,
+    "group": "Radiation",
+    "name": "Rutherford",
+    "symbol": "rd",
+    "factor": 1000000,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2d94"
+  },
+  {
+    "id": 28,
+    "group": "Temperature",
+    "name": "Celsius",
+    "symbol": "°C",
+    "factor": 1,
+    "offset": 273.15,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2dbd"
+  },
+  {
+    "id": 79,
+    "group": "Temperature",
+    "name": "Fahrenheit",
+    "symbol": "°F",
+    "factor": 0.5555555555555556,
+    "offset": 255.3722222222222,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2de6"
+  },
+  {
+    "id": 143,
+    "group": "Temperature",
+    "name": "Kelvin",
+    "symbol": "K",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2e15"
+  },
+  {
+    "id": 271,
+    "group": "Temperature",
+    "name": "Rankine",
+    "symbol": "°R",
+    "factor": 0.5555555555555556,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2e44"
+  },
+  {
+    "id": 7,
+    "group": "Time",
+    "name": "Atomic Unit Of Time",
+    "symbol": "au",
+    "factor": 2.418884254e-17,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2e6b"
+  },
+  {
+    "id": 38,
+    "group": "Time",
+    "name": "Century",
+    "symbol": "c",
+    "factor": 3155695200,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2e94"
+  },
+  {
+    "id": 58,
+    "group": "Time",
+    "name": "Day",
+    "symbol": "d",
+    "factor": 86400,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2ebd"
+  },
+  {
+    "id": 60,
+    "group": "Time",
+    "name": "Decade",
+    "symbol": "dec",
+    "factor": 315569520,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2ee6"
+  },
+  {
+    "id": 98,
+    "group": "Time",
+    "name": "Fortnight",
+    "symbol": "fn",
+    "factor": 1209600,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2f0f"
+  },
+  {
+    "id": 130,
+    "group": "Time",
+    "name": "Hour Time",
+    "symbol": "h",
+    "factor": 3600,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2f3e"
+  },
+  {
+    "id": 141,
+    "group": "Time",
+    "name": "Jiffy",
+    "symbol": "j",
+    "factor": 0.016666666666666666,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2f6d"
+  },
+  {
+    "id": 192,
+    "group": "Time",
+    "name": "Microsecond",
+    "symbol": "μs",
+    "factor": 0.000001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2f9c"
+  },
+  {
+    "id": 207,
+    "group": "Time",
+    "name": "Millisecond",
+    "symbol": "ms",
+    "factor": 0.001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2fcb"
+  },
+  {
+    "id": 212,
+    "group": "Time",
+    "name": "Minute",
+    "symbol": "min",
+    "factor": 60,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_2ffa"
+  },
+  {
+    "id": 215,
+    "group": "Time",
+    "name": "Month",
+    "symbol": "mo",
+    "factor": 2629746,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3029"
+  },
+  {
+    "id": 246,
+    "group": "Time",
+    "name": "Planck Time",
+    "symbol": "tᵨ",
+    "factor": 5.39106e-44,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3058"
+  },
+  {
+    "id": 277,
+    "group": "Time",
+    "name": "Second",
+    "symbol": "s",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3087"
+  },
+  {
+    "id": 328,
+    "group": "Time",
+    "name": "Week",
+    "symbol": "wk",
+    "factor": 604800,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_30b6"
+  },
+  {
+    "id": 331,
+    "group": "Time",
+    "name": "Year",
+    "symbol": "yr",
+    "factor": 31556952,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_30e5"
+  },
+  {
+    "id": 221,
+    "group": "Torque",
+    "name": "Newton Metre",
+    "symbol": "N·m",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3114"
+  },
+  {
+    "id": 96,
+    "group": "Torque",
+    "name": "Foot Pound Force",
+    "symbol": "ft·lbf",
+    "factor": 1.3558179483314003,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_313d"
+  },
+  {
+    "id": 95,
+    "group": "Torque",
+    "name": "Foot Poundal Torque",
+    "symbol": "ft·pdl",
+    "factor": 0.0421401100938048,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3166"
+  },
+  {
+    "id": 140,
+    "group": "Torque",
+    "name": "Inch Pound Force",
+    "symbol": "in·lbf",
+    "factor": 0.1129848290276167,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3195"
+  },
+  {
+    "id": 139,
+    "group": "Torque",
+    "name": "Inch Poundal",
+    "symbol": "in·pdl",
+    "factor": 0.0035116758411504,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_31c4"
+  },
+  {
+    "id": 186,
+    "group": "Torque",
+    "name": "Metre Kilogram",
+    "symbol": "m·kg",
+    "factor": 9.80665,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_31f3"
+  },
+  {
+    "id": 33,
+    "group": "Velocity",
+    "name": "Centimetre Per Second",
+    "symbol": "cm·s⁻¹",
+    "factor": 0.01,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_321c"
+  },
+  {
+    "id": 91,
+    "group": "Velocity",
+    "name": "Foot Per Second",
+    "symbol": "ft·s⁻¹",
+    "factor": 0.3048,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3245"
+  },
+  {
+    "id": 136,
+    "group": "Velocity",
+    "name": "Inch Per Second",
+    "symbol": "in·s⁻¹",
+    "factor": 0.0254,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3274"
+  },
+  {
+    "id": 157,
+    "group": "Velocity",
+    "name": "Kilometre Per Hour",
+    "symbol": "km·h⁻¹",
+    "factor": 0.2777777777777778,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_32a3"
+  },
+  {
+    "id": 167,
+    "group": "Velocity",
+    "name": "Knot",
+    "symbol": "kn",
+    "factor": 0.5144444444444444,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_32d2"
+  },
+  {
+    "id": 178,
+    "group": "Velocity",
+    "name": "Mach",
+    "symbol": "M",
+    "factor": 340.2933,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3301"
+  },
+  {
+    "id": 189,
+    "group": "Velocity",
+    "name": "Metre Per Second",
+    "symbol": "m·s⁻¹",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3330"
+  },
+  {
+    "id": 198,
+    "group": "Velocity",
+    "name": "Mile Per Hour",
+    "symbol": "mph",
+    "factor": 0.44704,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_335f"
+  },
+  {
+    "id": 285,
+    "group": "Velocity",
+    "name": "Speed Of Light",
+    "symbol": "c",
+    "factor": 299792458,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_338e"
+  },
+  {
+    "id": 35,
+    "group": "ViscosityDynamic",
+    "name": "Centipoise",
+    "symbol": "cP",
+    "factor": 0.001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_33b7"
+  },
+  {
+    "id": 231,
+    "group": "ViscosityDynamic",
+    "name": "Pascal Second",
+    "symbol": "Pa·s",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_33e6"
+  },
+  {
+    "id": 249,
+    "group": "ViscosityDynamic",
+    "name": "Poise",
+    "symbol": "P",
+    "factor": 0.1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3415"
+  },
+  {
+    "id": 257,
+    "group": "ViscosityDynamic",
+    "name": "Pound Per Foot Hour",
+    "symbol": "lb·ft⁻¹·h⁻¹",
+    "factor": 0.0004133788888888889,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3444"
+  },
+  {
+    "id": 258,
+    "group": "ViscosityDynamic",
+    "name": "Pound Per Foot Minute",
+    "symbol": "lb·ft⁻¹·min⁻¹",
+    "factor": 0.024802733333333334,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3473"
+  },
+  {
+    "id": 259,
+    "group": "ViscosityDynamic",
+    "name": "Pound Per Foot Second",
+    "symbol": "lb·ft⁻¹·s⁻¹",
+    "factor": 1.488164,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_34a2"
+  },
+  {
+    "id": 253,
+    "group": "ViscosityDynamic",
+    "name": "Pound Force Second Per Square Foot",
+    "symbol": "lbf·s·ft⁻²",
+    "factor": 47.88026,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_34d1"
+  },
+  {
+    "id": 254,
+    "group": "ViscosityDynamic",
+    "name": "Pound Force Second Per Square Inch",
+    "symbol": "lbf·s·in⁻²",
+    "factor": 6894.75744,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3500"
+  },
+  {
+    "id": 36,
+    "group": "ViscosityKinematic",
+    "name": "Centistokes",
+    "symbol": "cSt",
+    "factor": 0.000001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3529"
+  },
+  {
+    "id": 294,
+    "group": "ViscosityKinematic",
+    "name": "Square Metre Per Second",
+    "symbol": "m²·s⁻¹",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3558"
+  },
+  {
+    "id": 289,
+    "group": "ViscosityKinematic",
+    "name": "Square Foot Per Second",
+    "symbol": "ft²·s⁻¹",
+    "factor": 0.09290304,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3587"
+  },
+  {
+    "id": 302,
+    "group": "ViscosityKinematic",
+    "name": "Stokes",
+    "symbol": "St",
+    "factor": 0.0001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_35b6"
+  },
+  {
+    "id": 1,
+    "group": "Volume",
+    "name": "Acre Foot",
+    "symbol": "ac·ft",
+    "factor": 1233.48183754752,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_35dd"
+  },
+  {
+    "id": 11,
+    "group": "Volume",
+    "name": "Barrel UK",
+    "symbol": "bl",
+    "factor": 0.16365924,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3606"
+  },
+  {
+    "id": 12,
+    "group": "Volume",
+    "name": "Barrel US",
+    "symbol": "bl",
+    "factor": 0.119240471196,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_362f"
+  },
+  {
+    "id": 19,
+    "group": "Volume",
+    "name": "Bucket",
+    "symbol": "bkt",
+    "factor": 0.01818436,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3658"
+  },
+  {
+    "id": 20,
+    "group": "Volume",
+    "name": "Bushel",
+    "symbol": "bu",
+    "factor": 0.03636872,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3681"
+  },
+  {
+    "id": 42,
+    "group": "Volume",
+    "name": "Cubic Foot",
+    "symbol": "cu ft",
+    "factor": 0.028316846592,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_36aa"
+  },
+  {
+    "id": 45,
+    "group": "Volume",
+    "name": "Cubic Inch",
+    "symbol": "cu in",
+    "factor": 0.000016387064,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_36d3"
+  },
+  {
+    "id": 48,
+    "group": "Volume",
+    "name": "Cubic Metre",
+    "symbol": "m³",
+    "factor": 1,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_36fc"
+  },
+  {
+    "id": 51,
+    "group": "Volume",
+    "name": "Cubic Mile",
+    "symbol": "cu mi",
+    "factor": 4168181825.4405794,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3725"
+  },
+  {
+    "id": 52,
+    "group": "Volume",
+    "name": "Cubic Millimetre",
+    "symbol": "mm³",
+    "factor": 1e-9,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_374e"
+  },
+  {
+    "id": 53,
+    "group": "Volume",
+    "name": "Cubic Yard",
+    "symbol": "cu yd",
+    "factor": 0.764554857984,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3777"
+  },
+  {
+    "id": 54,
+    "group": "Volume",
+    "name": "Cup Canadian",
+    "symbol": "c",
+    "factor": 0.0002273045,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_37a0"
+  },
+  {
+    "id": 55,
+    "group": "Volume",
+    "name": "Cup Metric",
+    "symbol": "c",
+    "factor": 0.00025,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_37c9"
+  },
+  {
+    "id": 56,
+    "group": "Volume",
+    "name": "Cup US",
+    "symbol": "c",
+    "factor": 0.0002365882365,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_37f2"
+  },
+  {
+    "id": 65,
+    "group": "Volume",
+    "name": "Drop UK",
+    "symbol": "gtt",
+    "factor": 9.8656467013888e-8,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_381b"
+  },
+  {
+    "id": 66,
+    "group": "Volume",
+    "name": "Drop US",
+    "symbol": "gtt",
+    "factor": 8.2148693229166e-8,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3844"
+  },
+  {
+    "id": 83,
+    "group": "Volume",
+    "name": "Fluid Drachm UK",
+    "symbol": "fl dr",
+    "factor": 0.0000035516328125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_386d"
+  },
+  {
+    "id": 84,
+    "group": "Volume",
+    "name": "Fluid Dram US",
+    "symbol": "fl dr",
+    "factor": 0.0000036966911953125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3896"
+  },
+  {
+    "id": 85,
+    "group": "Volume",
+    "name": "Fluid Ounce UK",
+    "symbol": "fl oz",
+    "factor": 0.0000284130625,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_38bf"
+  },
+  {
+    "id": 86,
+    "group": "Volume",
+    "name": "Fluid Ounce US",
+    "symbol": "fl oz",
+    "factor": 0.0000295735295625,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_38e8"
+  },
+  {
+    "id": 87,
+    "group": "Volume",
+    "name": "Fluid Scruple",
+    "symbol": "fl s",
+    "factor": 0.0000011838776041666,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3911"
+  },
+  {
+    "id": 101,
+    "group": "Volume",
+    "name": "Gallon UK",
+    "symbol": "gal",
+    "factor": 0.00454609,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_393a"
+  },
+  {
+    "id": 102,
+    "group": "Volume",
+    "name": "Gallon US",
+    "symbol": "gal",
+    "factor": 0.003785411784,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3963"
+  },
+  {
+    "id": 113,
+    "group": "Volume",
+    "name": "Gill UK",
+    "symbol": "gi",
+    "factor": 0.0001420653125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_398c"
+  },
+  {
+    "id": 114,
+    "group": "Volume",
+    "name": "Gill US",
+    "symbol": "gi",
+    "factor": 0.00011829411825,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_39b5"
+  },
+  {
+    "id": 123,
+    "group": "Volume",
+    "name": "Hogshead UK",
+    "symbol": "hhd",
+    "factor": 0.32731848,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_39de"
+  },
+  {
+    "id": 124,
+    "group": "Volume",
+    "name": "Hogshead US",
+    "symbol": "hhd",
+    "factor": 0.238480942392,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3a07"
+  },
+  {
+    "id": 173,
+    "group": "Volume",
+    "name": "Litre",
+    "symbol": "l",
+    "factor": 0.001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3a36"
+  },
+  {
+    "id": 203,
+    "group": "Volume",
+    "name": "Millilitre Cubic Centimetre",
+    "symbol": "ml",
+    "factor": 0.000001,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3a65"
+  },
+  {
+    "id": 210,
+    "group": "Volume",
+    "name": "Minim UK",
+    "symbol": "min",
+    "factor": 5.9193880208333e-8,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3a94"
+  },
+  {
+    "id": 211,
+    "group": "Volume",
+    "name": "Minim US",
+    "symbol": "min",
+    "factor": 6.1611519921875e-8,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3ac3"
+  },
+  {
+    "id": 234,
+    "group": "Volume",
+    "name": "Peck",
+    "symbol": "pk",
+    "factor": 0.00909218,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3af2"
+  },
+  {
+    "id": 236,
+    "group": "Volume",
+    "name": "Perch",
+    "symbol": "per",
+    "factor": 0.700841953152,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3b21"
+  },
+  {
+    "id": 241,
+    "group": "Volume",
+    "name": "Pint UK",
+    "symbol": "pt",
+    "factor": 0.00056826125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3b50"
+  },
+  {
+    "id": 242,
+    "group": "Volume",
+    "name": "Pint US",
+    "symbol": "pt",
+    "factor": 0.000473176473,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3b7f"
+  },
+  {
+    "id": 263,
+    "group": "Volume",
+    "name": "Pounds Of Jet Fuel",
+    "symbol": "lb",
+    "factor": 0.000564169614427859,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3bae"
+  },
+  {
+    "id": 265,
+    "group": "Volume",
+    "name": "Quart UK",
+    "symbol": "qt",
+    "factor": 0.0011365225,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3bdd"
+  },
+  {
+    "id": 266,
+    "group": "Volume",
+    "name": "Quart US",
+    "symbol": "qt",
+    "factor": 0.000946352946,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3c0c"
+  },
+  {
+    "id": 304,
+    "group": "Volume",
+    "name": "Tablespoon Canadian",
+    "symbol": "tbsp",
+    "factor": 0.00001420653125,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3c3b"
+  },
+  {
+    "id": 305,
+    "group": "Volume",
+    "name": "Tablespoon Metric",
+    "symbol": "tbsp",
+    "factor": 0.000015,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3c6a"
+  },
+  {
+    "id": 306,
+    "group": "Volume",
+    "name": "Tablespoon UK",
+    "symbol": "tbsp",
+    "factor": 0.0000177581640625,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3c99"
+  },
+  {
+    "id": 307,
+    "group": "Volume",
+    "name": "Tablespoon US",
+    "symbol": "tbsp",
+    "factor": 0.0000147867647825,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3cc8"
+  },
+  {
+    "id": 308,
+    "group": "Volume",
+    "name": "Teaspoon Canadian",
+    "symbol": "tsp",
+    "factor": 0.0000047355104166666,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3cf7"
+  },
+  {
+    "id": 309,
+    "group": "Volume",
+    "name": "Teaspoon Metric",
+    "symbol": "tsp",
+    "factor": 0.000005,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3d26"
+  },
+  {
+    "id": 310,
+    "group": "Volume",
+    "name": "Teaspoon UK",
+    "symbol": "tsp",
+    "factor": 0.0000059193880208333,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3d55"
+  },
+  {
+    "id": 311,
+    "group": "Volume",
+    "name": "Teaspoon US",
+    "symbol": "tsp",
+    "factor": 0.000004928921595,
+    "offset": 0,
+    "reciprocal": false,
+    "source": "Calculator2.dll Units::.cctor RVA 0x6b60c / IL_3d84"
+  }
+]

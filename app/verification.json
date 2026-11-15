@@ -1,0 +1,47 @@
+{
+  "unit_count": 340,
+  "unit_categories": 26,
+  "constant_count": 126,
+  "mechanics_mismatches": [],
+  "unique_unit_ids": 340,
+  "source_files_present": [
+    "app/units.json",
+    "app/constants.json",
+    "app/mechanics.json",
+    "app/src/engine.rs",
+    "app/src/main.rs",
+    "app/Cargo.toml"
+  ],
+  "rust_build": "blocked: Cargo unavailable / command tools denied",
+  "runtime_tests": "not run",
+  "screenshot": "not generated",
+  "visual_comparison": "not run",
+  "build": {
+    "status": "passed",
+    "method": "Craft Anything rebuild_check",
+    "profile": "dev",
+    "executable": "Calcolatrice.exe",
+    "sha256": "708c9676fa2294006f0ad4e38926a610217c3073016f0ee579d32dfa25fd0530"
+  },
+  "runtime_smoke": {
+    "passed": true,
+    "count": 35,
+    "failures": 0,
+    "report": "shots/screenshot.checks.json"
+  },
+  "visual": {
+    "reference": "../reference/picture-1.png",
+    "screenshot": "shots/screenshot.png",
+    "rebuild_similarity": 0.97,
+    "layout_similarity": 0.9845120614035088,
+    "perceptual_similarity": 0.9501751259881657,
+    "all_six_mode_screenshots_inspected": true
+  },
+  "unverified": [
+    "complete numerical equivalence with original mechanics",
+    "live currency rates",
+    "persistence between separate app processes",
+    "cargo test suite",
+    "optimized release profile"
+  ]
+}

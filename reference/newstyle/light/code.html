@@ -1,0 +1,587 @@
+<!DOCTYPE html><html class="h-full bg-slate-100" lang="it"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Calcolatrice Di Base</title>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+            },
+            surface: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              800: '#1e293b',
+              900: '#0f172a',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<!-- Google Font: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style data-purpose="custom-acrylic-effects">
+    /* Light Fluent / Glassmorphism effects */
+    .acrylic-backdrop {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(36px) saturate(180%);
+      -webkit-backdrop-filter: blur(36px) saturate(180%);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .calc-button {
+      transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.9), 0 2px 5px -1px rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+    }
+
+    .calc-button:hover {
+      transform: translateY(-1px);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 1), 0 5px 12px -2px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+    }
+
+    .calc-button:active {
+      transform: translateY(1px) scale(0.985);
+      box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+    }
+
+    .accent-glow {
+      box-shadow: 0 8px 24px -4px rgba(14, 165, 233, 0.42), inset 0 1px 1px 0 rgba(255, 255, 255, 0.5);
+    }
+    .accent-glow:hover {
+      box-shadow: 0 12px 30px -2px rgba(14, 165, 233, 0.55), inset 0 1px 1px 0 rgba(255, 255, 255, 0.65);
+    }
+
+    /* Custom subtle scrollbar */
+    .custom-scroll::-webkit-scrollbar {
+      width: 5px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: rgba(0, 0, 0, 0.12);
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: rgba(0, 0, 0, 0.22);
+    }
+  </style>
+</head>
+<body class="h-full flex items-center justify-center p-2 sm:p-4 text-slate-800 antialiased selection:bg-brand-500 selection:text-white bg-gradient-to-br from-slate-100 via-sky-50/40 to-indigo-50/50 min-h-screen relative overflow-hidden">
+<!-- Ambient diffuse light spots in background for glass refraction -->
+<div class="absolute -top-32 -left-32 w-96 h-96 bg-sky-200/50 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -right-32 w-96 h-96 bg-indigo-200/40 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-32 left-1/3 w-96 h-96 bg-cyan-200/40 rounded-full blur-3xl pointer-events-none"></div>
+<!-- BEGIN: DesktopWindowContainer -->
+<!-- Outer window shell mimicking desktop fluent design window with light acrylic glass -->
+<div class="acrylic-backdrop w-full max-w-5xl h-[880px] max-h-[96vh] rounded-3xl border border-white/80 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.12),0_0_0_1px_rgba(255,255,255,0.7)] overflow-hidden flex flex-col relative select-none">
+<!-- BEGIN: TitleBar -->
+<!-- Window controls & top navigational bar -->
+<header class="h-12 border-b border-slate-200/60 bg-white/40 flex items-center justify-between px-4 text-xs font-medium text-slate-600 shrink-0" data-purpose="window-titlebar">
+<!-- Left side: Mode Title & Nav -->
+<div class="flex items-center space-x-3">
+<button aria-label="Torna indietro" class="p-1.5 rounded-lg hover:bg-slate-200/60 hover:text-slate-900 text-slate-600 transition-colors" id="btn-back-nav">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M10 19l-7-7m0 0l7-7m-7 7h18" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<span class="text-slate-800 text-sm font-semibold tracking-wide flex items-center gap-2">
+          Di Base
+          <span class="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-brand-500/10 text-brand-600 border border-brand-500/25">Pro</span>
+</span>
+</div>
+<!-- Right side: Window action buttons -->
+<div class="flex items-center space-x-1" data-purpose="window-controls">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-slate-200/60 text-slate-500 hover:text-slate-800 transition-colors" title="Riduci a icona">
+<span class="w-2.5 h-[1.5px] bg-current"></span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-slate-200/60 text-slate-500 hover:text-slate-800 transition-colors" title="Ingrandisci">
+<span class="w-2.5 h-2.5 border border-current rounded-sm"></span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-rose-500 hover:text-white text-slate-500 transition-colors" title="Chiudi">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewBox="0 0 24 24">
+<line x1="18" x2="6" y1="6" y2="18"></line>
+<line x1="6" x2="18" y1="6" y2="18"></line>
+</svg>
+</button>
+</div>
+</header>
+<!-- END: TitleBar -->
+<!-- Main Workspace (Left Rail + Calculator + History Sidebar) -->
+<div class="flex-1 flex overflow-hidden">
+<!-- BEGIN: NavigationRail -->
+<!-- Left sidebar with converter tool shortcuts -->
+<aside class="w-14 sm:w-16 border-r border-slate-200/60 flex flex-col items-center py-3 justify-between shrink-0 bg-white/35" data-purpose="mode-navigation-rail">
+<!-- Top App Mode Icons -->
+<div class="flex flex-col items-center space-y-2 w-full px-2">
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all" title="Menu navigazione">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<div class="w-6 h-[1px] bg-slate-200/80 my-1"></div>
+<!-- Mode button active (Standard) -->
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-brand-600 bg-brand-500/15 border border-brand-500/30 shadow-sm transition-all" title="Calcolatrice Standard">
+<span class="text-base font-semibold leading-none">±</span>
+</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all" title="Convertitore Percentuale">
+<span class="text-sm font-medium">%</span>
+</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all font-mono text-xs" title="Programmatore (Binario)">
+            01
+          </button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all text-sm font-medium" title="Radice quadrata &amp; Calcolo scientifico">
+            √
+          </button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all text-base font-semibold" title="Valuta Euro">
+            €
+          </button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all text-xs font-semibold" title="Massa &amp; Peso">
+            kg
+          </button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all text-sm font-bold" title="Memoria estesa">
+            M
+          </button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all" title="Cronologia rapida">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="9" stroke-width="2"></circle>
+<path d="M12 7v5l3 2" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all" title="Preferiti">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" stroke-width="2"></polygon>
+</svg>
+</button>
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-white/60 transition-all text-sm font-bold" title="Informazioni">
+            ?
+          </button>
+</div>
+<!-- Bottom Settings Gear -->
+<button class="w-10 h-10 rounded-xl flex items-center justify-center text-slate-500 hover:text-slate-900 hover:bg-white/60 transition-all" title="Impostazioni">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<circle cx="12" cy="12" r="3" stroke-width="2"></circle>
+</svg>
+</button>
+</aside>
+<!-- END: NavigationRail -->
+<!-- BEGIN: MainCalculatorSection -->
+<!-- Center section with the interactive keypad and main readout -->
+<main class="flex-1 flex flex-col p-4 sm:p-6 lg:p-8 min-w-[340px] max-w-[460px] border-r border-slate-200/60 bg-white/20" data-purpose="calculator-main">
+<!-- Calculator LCD Screen Display -->
+<div class="flex flex-col justify-end text-right px-4 py-4 min-h-[140px] mb-4 rounded-2xl bg-white/40 border border-white/60 shadow-[inset_0_1px_2px_rgba(0,0,0,0.03)]" data-purpose="calculator-display-container">
+<!-- Pending Expression / Operation trail -->
+<div class="text-sm font-medium text-slate-500 h-6 tracking-wider font-mono" id="sub-display">&nbsp;</div>
+<!-- Main current operand or final calculated result -->
+<div class="text-5xl sm:text-6xl font-semibold text-slate-950 tracking-tight break-all font-sans leading-tight mt-1" id="main-display">
+            0
+          </div>
+</div>
+<!-- Keypad Grid -->
+<div class="grid grid-cols-4 gap-2.5 sm:gap-3 flex-1" data-purpose="keypad-matrix">
+<!-- Top Row 1: Function Header / Cyan Row styled for Light Mode -->
+<button class="calc-button bg-brand-500 hover:bg-brand-600 text-white font-medium text-sm sm:text-base rounded-2xl flex items-center justify-center h-14 border border-brand-400/40 shadow-sm" data-action="memory">
+            Mem.
+          </button>
+<button class="calc-button bg-brand-500 hover:bg-brand-600 text-white font-medium text-lg rounded-2xl flex items-center justify-center h-14 border border-brand-400/40 shadow-sm" data-action="backspace" title="Cancella ultima cifra">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M12 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2M3 12l6.5-6.5a2 2 0 011.414-.586H20a2 2 0 012 2v10a2 2 0 01-2 2h-9.086a2 2 0 01-1.414-.586L3 12z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<button class="calc-button bg-brand-500 hover:bg-brand-600 text-white font-medium text-sm sm:text-base rounded-2xl flex items-center justify-center h-14 border border-brand-400/40 shadow-sm" data-action="clear-entry">
+            CE
+          </button>
+<button class="calc-button bg-brand-500 hover:bg-brand-600 text-white font-medium text-sm sm:text-base rounded-2xl flex items-center justify-center h-14 border border-brand-400/40 shadow-sm" data-action="clear">
+            C
+          </button>
+<!-- Row 2: Secondary operators -->
+<button class="calc-button bg-amber-500 hover:bg-amber-600 active:brightness-95 text-white font-bold text-xl rounded-2xl flex items-center justify-center h-14 border border-amber-400/60 shadow-sm transition-all" data-action="negate">
+            ±
+          </button>
+<button class="calc-button bg-amber-500 hover:bg-amber-600 active:brightness-95 text-white font-bold text-xl rounded-2xl flex items-center justify-center h-14 border border-amber-400/60 shadow-sm transition-all" data-action="percent">
+            %
+          </button>
+<button class="calc-button bg-orange-500 hover:bg-orange-600 active:brightness-95 text-white font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border border-orange-400/60 shadow-sm transition-all" data-op="÷">
+            ÷
+          </button>
+<button class="calc-button bg-orange-500 hover:bg-orange-600 active:brightness-95 text-white font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border border-orange-400/60 shadow-sm transition-all" data-op="×">
+            ×
+          </button>
+<!-- Row 3: 7 8 9 - -->
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="7" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+            7
+          </button>
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="8" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+            8
+          </button>
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="9" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+            9
+          </button>
+<button class="calc-button bg-orange-500 hover:bg-orange-600 active:brightness-95 text-white font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border border-orange-400/60 shadow-sm transition-all" data-op="-">
+            −
+          </button>
+<!-- Row 4: 4 5 6 + -->
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="4" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+            4
+          </button>
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="5" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+            5
+          </button>
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="6" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+            6
+          </button>
+<button class="calc-button bg-orange-500 hover:bg-orange-600 active:brightness-95 text-white font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border border-orange-400/60 shadow-sm transition-all" data-op="+">
+            +
+          </button>
+<!-- Bottom Grid section (1-3 and 0, comma, with tall "=" button) -->
+<div class="col-span-3 grid grid-cols-3 gap-2.5 sm:gap-3"><button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="1" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+              1
+            </button>
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="2" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+              2
+            </button>
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="3" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+              3
+            </button>
+<!-- Zero & Decimal Comma -->
+<button class="calc-button col-span-2 font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm transition-all calc-button-numeric text-slate-950" data-num="0" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+              0
+            </button>
+<button class="calc-button font-bold text-2xl rounded-2xl flex items-center justify-center h-14 border shadow-sm font-serif transition-all calc-button-numeric text-slate-950" data-action="comma" style="background: linear-gradient(rgb(226, 232, 240) 0%, rgb(203, 213, 225) 100%); border-color: rgb(148, 163, 184); box-shadow: rgba(15, 23, 42, 0.15) 0px 4px 6px -1px, rgba(255, 255, 255, 0.7) 0px 1px 0px inset;">
+              ,
+            </button></div>
+<!-- Prominent Glowing Equals Button spanning 2 rows -->
+<div class="col-span-1">
+<button class="calc-button w-full h-full min-h-[120px] bg-gradient-to-b from-amber-500 via-orange-500 to-orange-600 hover:brightness-105 active:brightness-95 text-white font-bold text-4xl rounded-2xl flex items-center justify-center border border-orange-400 shadow-[0_8px_24px_-4px_rgba(249,115,22,0.5),inset_0_1px_1px_0_rgba(255,255,255,0.6)] transition-all" data-action="calculate" id="btn-equals">
+              =
+            </button>
+</div>
+</div>
+</main>
+<!-- END: MainCalculatorSection -->
+<!-- BEGIN: HistoryAndMemoryDrawer -->
+<!-- Right Side Panel: History (Cronologia) and Memory (Memoria) -->
+<section class="flex-1 flex flex-col p-6 min-w-[280px] bg-white/30 overflow-hidden" data-purpose="history-memory-panel">
+<!-- Tabs Header: Memoria vs Cronologia -->
+<div class="flex items-center space-x-8 border-b border-slate-200/70 pb-2" data-purpose="tabs-header">
+<button class="text-sm font-medium text-slate-500 hover:text-slate-800 transition-colors pb-2 relative" id="tab-memoria">
+            Memoria
+          </button>
+<button class="text-sm font-semibold text-slate-900 tracking-wide pb-2 relative" id="tab-cronologia">
+            Cronologia
+            <!-- Cyan accent indicator bar -->
+<span class="absolute bottom-0 left-0 right-0 h-1 bg-brand-500 rounded-full shadow-[0_0_8px_#0ea5e9]"></span>
+</button>
+</div>
+<!-- History Action bar (Cancella) -->
+<div class="flex items-center justify-start py-4">
+<button class="inline-flex items-center space-x-1.5 text-xs font-medium text-slate-500 hover:text-rose-600 hover:bg-rose-50 px-2.5 py-1.5 rounded-lg transition-all group" id="btn-clear-history">
+<svg class="w-3.5 h-3.5 text-slate-500 group-hover:text-rose-600 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<span>Cancella</span>
+</button>
+</div>
+<!-- History Log Items container -->
+<div class="flex-1 overflow-y-auto custom-scroll pr-2 space-y-3" id="history-container"><!-- Sample Items pre-loaded with high contrast styling -->
+<div class="history-item p-3 rounded-xl hover:bg-white/80 transition-all text-right cursor-pointer group border border-slate-200/50 hover:border-orange-200 bg-white/40 shadow-sm">
+<div class="text-xs text-slate-500 font-semibold tracking-wider font-mono">42 - 15 =</div>
+<div class="text-2xl font-bold text-slate-900 group-hover:text-orange-600 transition-colors">27</div>
+</div>
+<div class="history-item p-3 rounded-xl hover:bg-white/80 transition-all text-right cursor-pointer group border border-slate-200/50 hover:border-orange-200 bg-white/40 shadow-sm">
+<div class="text-xs text-slate-500 font-semibold tracking-wider font-mono">15 =</div>
+<div class="text-2xl font-bold text-slate-900 group-hover:text-orange-600 transition-colors">15</div>
+</div>
+<div class="history-item p-3 rounded-xl hover:bg-white/80 transition-all text-right cursor-pointer group border border-slate-200/50 hover:border-orange-200 bg-white/40 shadow-sm">
+<div class="text-xs text-slate-500 font-semibold tracking-wider font-mono">15 =</div>
+<div class="text-2xl font-bold text-slate-900 group-hover:text-orange-600 transition-colors">15</div>
+</div>
+<div class="history-item p-3 rounded-xl hover:bg-white/80 transition-all text-right cursor-pointer group border border-slate-200/50 hover:border-orange-200 bg-white/40 shadow-sm">
+<div class="text-xs text-slate-500 font-semibold tracking-wider font-mono">9 + 6 + 3 =</div>
+<div class="text-2xl font-bold text-slate-900 group-hover:text-orange-600 transition-colors">18</div>
+</div></div>
+</section>
+<!-- END: HistoryAndMemoryDrawer -->
+</div>
+</div>
+<!-- END: DesktopWindowContainer -->
+<!-- BEGIN: InteractiveScript -->
+<script data-purpose="calculator-logic">
+    (function () {
+      // Internal Calculator State
+      let currentInput = "0";
+      let previousOperand = null;
+      let pendingOperator = null;
+      let resetInputOnNextNumber = false;
+      let currentExpression = "";
+
+      const mainDisplay = document.getElementById("main-display");
+      const subDisplay = document.getElementById("sub-display");
+      const historyContainer = document.getElementById("history-container");
+      const clearHistoryBtn = document.getElementById("btn-clear-history");
+
+      function updateDisplay() {
+        // Format thousands separator with Italian locale (dots for thousands, commas for decimals)
+        let displayStr = currentInput;
+        mainDisplay.innerText = displayStr;
+        subDisplay.innerText = currentExpression || "\u00A0";
+      }
+
+      function handleNumber(numStr) {
+        if (currentInput === "0" || resetInputOnNextNumber) {
+          currentInput = numStr;
+          resetInputOnNextNumber = false;
+        } else {
+          if (currentInput.length < 16) {
+            currentInput += numStr;
+          }
+        }
+        updateDisplay();
+      }
+
+      function handleComma() {
+        if (resetInputOnNextNumber) {
+          currentInput = "0,";
+          resetInputOnNextNumber = false;
+        } else if (!currentInput.includes(",")) {
+          currentInput += ",";
+        }
+        updateDisplay();
+      }
+
+      function parseItalianNumber(val) {
+        if (!val) return 0;
+        return parseFloat(val.replace(/\./g, "").replace(",", "."));
+      }
+
+      function formatItalianNumber(val) {
+        if (isNaN(val)) return "Errore";
+        // Convert to string using Italian comma format
+        const rounded = Number(Math.round(val + "e10") + "e-10");
+        return rounded.toString().replace(".", ",");
+      }
+
+      function executeOperation(op, a, b) {
+        switch (op) {
+          case "+":
+            return a + b;
+          case "-":
+          case "−":
+            return a - b;
+          case "×":
+          case "*":
+            return a * b;
+          case "÷":
+          case "/":
+            return b === 0 ? NaN : a / b;
+          default:
+            return b;
+        }
+      }
+
+      function handleOperator(op) {
+        const val = parseItalianNumber(currentInput);
+
+        if (pendingOperator !== null && !resetInputOnNextNumber) {
+          const result = executeOperation(pendingOperator, previousOperand, val);
+          currentInput = formatItalianNumber(result);
+          previousOperand = result;
+        } else {
+          previousOperand = val;
+        }
+
+        pendingOperator = op;
+        currentExpression = `${formatItalianNumber(previousOperand)} ${op}`;
+        resetInputOnNextNumber = true;
+        updateDisplay();
+      }
+
+      function handleCalculate() {
+        if (pendingOperator === null) {
+          // If no operation, add simple expression as seen in screenshot "15 = 15"
+          const val = currentInput;
+          addHistoryItem(`${val} =`, val);
+          return;
+        }
+
+        const secondVal = parseItalianNumber(currentInput);
+        const fullExpr = `${currentExpression} ${currentInput} =`;
+        const result = executeOperation(pendingOperator, previousOperand, secondVal);
+        const formattedResult = formatItalianNumber(result);
+
+        addHistoryItem(fullExpr, formattedResult);
+
+        currentInput = formattedResult;
+        currentExpression = "";
+        pendingOperator = null;
+        previousOperand = null;
+        resetInputOnNextNumber = true;
+        updateDisplay();
+      }
+
+      function addHistoryItem(expression, result) {
+        const item = document.createElement("div");
+        item.className = "history-item p-3 rounded-xl hover:bg-white/60 transition-all text-right cursor-pointer group border border-transparent hover:border-white/80";
+        item.innerHTML = `
+          <div class="text-xs text-slate-400 tracking-wider font-mono">${expression}</div>
+          <div class="text-2xl font-light text-slate-800 group-hover:text-brand-600 transition-colors">${result}</div>
+        `;
+
+        // Clicking a history entry restores its value
+        item.addEventListener("click", () => {
+          currentInput = result;
+          updateDisplay();
+        });
+
+        historyContainer.prepend(item);
+      }
+
+      function handleClearAll() {
+        currentInput = "0";
+        previousOperand = null;
+        pendingOperator = null;
+        currentExpression = "";
+        resetInputOnNextNumber = false;
+        updateDisplay();
+      }
+
+      function handleClearEntry() {
+        currentInput = "0";
+        updateDisplay();
+      }
+
+      function handleBackspace() {
+        if (resetInputOnNextNumber) return;
+        if (currentInput.length > 1) {
+          currentInput = currentInput.slice(0, -1);
+        } else {
+          currentInput = "0";
+        }
+        updateDisplay();
+      }
+
+      function handleNegate() {
+        if (currentInput === "0") return;
+        if (currentInput.startsWith("-")) {
+          currentInput = currentInput.substring(1);
+        } else {
+          currentInput = "-" + currentInput;
+        }
+        updateDisplay();
+      }
+
+      function handlePercent() {
+        const val = parseItalianNumber(currentInput);
+        const res = val / 100;
+        currentInput = formatItalianNumber(res);
+        updateDisplay();
+      }
+
+      // Event Listeners for Keypad buttons
+      document.querySelectorAll("[data-num]").forEach(btn => {
+        btn.addEventListener("click", () => handleNumber(btn.getAttribute("data-num")));
+      });
+
+      document.querySelectorAll("[data-op]").forEach(btn => {
+        btn.addEventListener("click", () => handleOperator(btn.getAttribute("data-op")));
+      });
+
+      document.querySelectorAll("[data-action]").forEach(btn => {
+        const action = btn.getAttribute("data-action");
+        btn.addEventListener("click", () => {
+          switch (action) {
+            case "comma":
+              handleComma();
+              break;
+            case "calculate":
+              handleCalculate();
+              break;
+            case "clear":
+              handleClearAll();
+              break;
+            case "clear-entry":
+              handleClearEntry();
+              break;
+            case "backspace":
+              handleBackspace();
+              break;
+            case "negate":
+              handleNegate();
+              break;
+            case "percent":
+              handlePercent();
+              break;
+            case "memory":
+              // Flash subtle hint for memory store
+              subDisplay.innerText = "Memoria: Salvato";
+              setTimeout(updateDisplay, 1200);
+              break;
+          }
+        });
+      });
+
+      // Clear History List
+      if (clearHistoryBtn) {
+        clearHistoryBtn.addEventListener("click", () => {
+          historyContainer.innerHTML = `
+            <div class="h-32 flex flex-col items-center justify-center text-slate-400 text-xs text-center px-4">
+              <span>Nessuna cronologia salvata</span>
+            </div>
+          `;
+        });
+      }
+
+      // Allow existing initial items in history to be clicked
+      document.querySelectorAll(".history-item").forEach(item => {
+        item.addEventListener("click", () => {
+          const valEl = item.querySelector(".text-2xl");
+          if (valEl) {
+            currentInput = valEl.innerText.trim();
+            updateDisplay();
+          }
+        });
+      });
+
+      // Keyboard support for enhanced realism
+      window.addEventListener("keydown", (e) => {
+        if (e.key >= "0" && e.key <= "9") handleNumber(e.key);
+        else if (e.key === "," || e.key === ".") handleComma();
+        else if (e.key === "+") handleOperator("+");
+        else if (e.key === "-") handleOperator("-");
+        else if (e.key === "*") handleOperator("×");
+        else if (e.key === "/") handleOperator("÷");
+        else if (e.key === "Enter" || e.key === "=") {
+          e.preventDefault();
+          handleCalculate();
+        } else if (e.key === "Backspace") handleBackspace();
+        else if (e.key === "Escape") handleClearAll();
+      });
+
+      // Initial LCD Render
+      updateDisplay();
+    })();
+  </script>
+<!-- END: InteractiveScript -->
+
+
+</body></html>
