@@ -415,7 +415,8 @@ impl CalcApp {
             ("2", 1, 4, 1, 1),
             ("3", 2, 4, 1, 1),
             ("=", 3, 4, 1, 2),
-            ("0", 0, 5, 2, 1),
+            ("0", 0, 5, 1, 1),
+            ("000", 1, 5, 1, 1),
             (",", 2, 5, 1, 1),
         ];
         for (label, x, y, cw, ch) in keys {
@@ -758,27 +759,108 @@ pub(super) fn history_card(ui: &mut egui::Ui, expression: &str, result: &str) ->
 }
 
 fn fitted_text(ui: &egui::Ui, rect: Rect, text: &str, size: f32, color: Color32, align: Align2) {
+    let painter = ui.painter().with_clip_rect(rect);
+    let pixel = ui.ctx().pixels_per_point().recip();
+    let inner = rect.shrink2(vec2(pixel * 0.5, 0.0));
+    let min_size = size.min(11.0);
     let mut font = FontId::proportional(size);
-    let width = ui
-        .painter()
-        .layout_no_wrap(text.into(), font.clone(), color)
-        .size()
-        .x;
-    if width > rect.width() {
-        font.size = (size * rect.width() / width).max(11.0);
+    let mut galley = painter.layout_no_wrap(text.into(), font.clone(), color);
+    let mut bounds = galley.rect.union(galley.mesh_bounds);
+
+    // Glyph advances are rounded to physical pixels, so recheck the measured width after scaling.
+    while bounds.width() > inner.width() && font.size > min_size {
+        font.size = (font.size * inner.width() / bounds.width())
+            .min(font.size - pixel)
+            .max(min_size);
+        galley = painter.layout_no_wrap(text.into(), font.clone(), color);
+        bounds = galley.rect.union(galley.mesh_bounds);
     }
-    let painter = ui.painter().with_clip_rect(rect.intersect(ui.clip_rect()));
-    painter.text(
-        if align == Align2::RIGHT_CENTER {
-            rect.right_center()
-        } else {
-            rect.center()
-        },
-        align,
-        text,
-        font,
-        color,
-    );
+    if bounds.width() > inner.width() {
+        let mut job = egui::text::LayoutJob::simple_singleline(text.into(), font, color);
+        job.wrap = egui::text::TextWrapping::truncate_at_width(inner.width());
+        galley = painter.layout_job(job);
+        bounds = galley.rect.union(galley.mesh_bounds);
+    }
+
+    let anchor = if align == Align2::RIGHT_CENTER {
+        inner.right_center()
+    } else {
+        inner.center()
+    };
+    let position = align.anchor_size(anchor, vec2(bounds.width(), galley.size().y)).min;
+    painter.galley(position - vec2(bounds.left(), 0.0), galley, color);
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn long_results_fit_inside_the_display() {
+        let ctx = egui::Context::default();
+        if let Ok(bytes) = std::fs::read("C:/Windows/Fonts/segoeui.ttf") {
+            let mut fonts = egui::FontDefinitions::default();
+            fonts.font_data.insert(
+                "Segoe UI".into(),
+                egui::FontData::from_owned(bytes).into(),
+            );
+            fonts
+                .families
+                .entry(egui::FontFamily::Proportional)
+                .or_default()
+                .insert(0, "Segoe UI".into());
+            ctx.set_fonts(fonts);
+        }
+
+        for scale in [1.0, 1.25, 1.5, 1.75, 2.0] {
+            for (width, height) in [(308.0, 34.0), (380.0, 72.0), (452.0, 98.0)] {
+                let rect = Rect::from_min_size(pos2(108.0, 114.0), vec2(width, height));
+                for result in [
+                    "3,2615786040443574690150032616",
+                    "−123\u{202f}456,12345678901234567890123",
+                    "−79\u{202f}228\u{202f}162\u{202f}514\u{202f}264\u{202f}337\u{202f}593\u{202f}543\u{202f}950\u{202f}335",
+                ] {
+                    let mut input = egui::RawInput::default();
+                    input
+                        .viewports
+                        .get_mut(&egui::ViewportId::ROOT)
+                        .unwrap()
+                        .native_pixels_per_point = Some(scale);
+                    let output = ctx.run(input, |ctx| {
+                        egui::CentralPanel::default().show(ctx, |ui| {
+                            fitted_text(
+                                ui,
+                                rect,
+                                result,
+                                (height * 0.82).clamp(32.0, 62.0),
+                                Color32::WHITE,
+                                Align2::RIGHT_CENTER,
+                            );
+                        });
+                    });
+                    let shape = output
+                        .shapes
+                        .into_iter()
+                        .find(|s| matches!(s.shape, egui::Shape::Text(_)))
+                        .unwrap();
+                    let egui::Shape::Text(text) = &shape.shape else {
+                        unreachable!()
+                    };
+                    assert_eq!(text.galley.text(), result);
+                    assert!(!text.galley.elided);
+                    let primitives = ctx.tessellate(vec![shape], output.pixels_per_point);
+                    let egui::epaint::Primitive::Mesh(mesh) = &primitives[0].primitive else {
+                        unreachable!()
+                    };
+                    let bounds = mesh.calc_bounds();
+                    assert!(
+                        rect.contains_rect(bounds),
+                        "{result} at scale {scale} and width {width}: {bounds:?} exceeds {rect:?}",
+                    );
+                }
+            }
+        }
+    }
 }
 
 fn rail_button(

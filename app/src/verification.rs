@@ -356,6 +356,28 @@ impl CalcApp {
             "7",
             self.answer == "7",
         );
+        for (name, viewport, keys) in [
+            (
+                "UI wide zero keys",
+                size,
+                [(140.0, 591.0), (140.0, 675.0), (245.0, 675.0)],
+            ),
+            (
+                "UI compact zero keys",
+                compact,
+                [(131.0, 462.0), (131.0, 525.0), (218.0, 525.0)],
+            ),
+        ] {
+            self.clear();
+            let [(one_x, one_y), (zero_x, zero_y), (triple_x, triple_y)] = keys;
+            self.ui_check_click(&ctx, viewport, &mut time, one_x, one_y);
+            self.ui_check_click(&ctx, viewport, &mut time, zero_x, zero_y);
+            let single = self.expression.clone();
+            self.ui_check_click(&ctx, viewport, &mut time, triple_x, triple_y);
+            let actual = [single.as_str(), self.expression.as_str()];
+            let expected = ["10", "10000"];
+            record(checks, name, actual, expected, actual == expected);
+        }
         self.ui_check_click(&ctx, compact, &mut time, 32.0, 83.0);
         record(checks, "UI compact menu opens", self.menu, true, self.menu);
         self.menu = false;

@@ -1,11 +1,11 @@
 ﻿{
-    "date":  "2026-11-15",
+    "date":  "2026-11-27",
     "profile":  "dev",
     "platform":  "windows-x86_64",
-    "sha256":  "8461edbf562a248af3f7865f365d8e2ac6d822053ee0356a86ddcd37e1018605",
-    "bytes":  14795264,
-    "smoke_checks":  44,
-    "unit_tests":  20,
+    "sha256":  "e179e3e128332032a752afbd1703a16e86daf39bb72d794f08ab12d1d4f446a4",
+    "bytes":  14807552,
+    "smoke_checks":  46,
+    "unit_tests":  21,
     "visual_scenarios":  34,
     "languages":  [
                       "en",

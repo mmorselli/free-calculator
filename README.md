@@ -97,7 +97,7 @@ Distribute the resulting executable together with its `languages` folder. Window
 
 ## Verification
 
-The current build passed **20 Rust tests** and **44 application checks**. The language tests cover system selection, regional fallback, English customization, missing or malformed files, placeholders, reloading, and compatibility with existing preferences.
+The current build passed **21 Rust tests** and **46 application checks**. The display test checks that long results fit at several window widths and display scales. The language tests cover system selection, regional fallback, English customization, missing or malformed files, placeholders, reloading, and compatibility with existing preferences.
 
 The application can generate screenshots and run its built-in checks with an isolated state:
 

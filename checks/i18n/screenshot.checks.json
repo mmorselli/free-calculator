@@ -259,13 +259,37 @@
       "passed": true
     },
     {
+      "actual": [
+        "10",
+        "10000"
+      ],
+      "expected": [
+        "10",
+        "10000"
+      ],
+      "name": "UI wide zero keys",
+      "passed": true
+    },
+    {
+      "actual": [
+        "10",
+        "10000"
+      ],
+      "expected": [
+        "10",
+        "10000"
+      ],
+      "name": "UI compact zero keys",
+      "passed": true
+    },
+    {
       "actual": true,
       "expected": true,
       "name": "UI compact menu opens",
       "passed": true
     }
   ],
-  "count": 44,
+  "count": 46,
   "failures": 0,
   "kind": "built-application smoke checks",
   "passed": true,
